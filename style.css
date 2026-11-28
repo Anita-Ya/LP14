@@ -1,0 +1,1524 @@
+/* ========================================================
+   Theme: Premium Ayurvedic (Dark Brown + Gold + Cream)
+   Primary: #3E2723 (Dark Brown)
+   Accent / CTA: #D4A017 (Gold)
+   Background: #FFF8E7 (Cream)
+   Max-width: 450px (Mobile-First)
+   ======================================================== */
+
+:root {
+    --primary-brown: #3E2723;
+    --primary-brown-light: #5D4037;
+    --primary-brown-dark: #271612;
+    --gold: #D4A017;
+    --gold-light: #F3CA65;
+    --gold-dark: #B38600;
+    --bg-cream: #FFF8E7;
+    --card-cream: #FFFDF7;
+    --border-gold: rgba(212, 160, 23, 0.35);
+    --text-dark: #3E2723;
+    --text-muted: #5D4037;
+    --white: #FFFFFF;
+    --shadow-soft: 0 4px 15px rgba(62, 39, 35, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #EDE4D1;
+    /* Outer frame on desktop */
+}
+
+body {
+    font-family: 'Hind', 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: #EDE4D1;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+/* Mobile-first Container (Max 450px) */
+.page-container {
+    max-width: 450px;
+    margin: 0 auto;
+    background-color: var(--bg-cream);
+    min-height: 100vh;
+    box-shadow: 0 0 25px rgba(62, 39, 35, 0.15);
+    position: relative;
+    padding-bottom: 30px;
+    overflow-x: hidden;
+}
+
+/* 1. Banner Image */
+.hero-image-wrapper {
+    width: 100%;
+    position: relative;
+    background-color: var(--bg-cream);
+    overflow: hidden;
+    border-bottom: 2px solid var(--gold);
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* 2. Banner Under Card (Matched to Reference Image) */
+.banner-intro-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(62, 39, 35, 0.15);
+    border-left: 6px solid #4A1515;
+    /* Deep reddish brown accent like reference */
+    border-radius: 12px;
+    margin: 16px 14px 14px;
+    padding: 16px 15px;
+    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.08);
+    position: relative;
+    text-align: left;
+}
+
+.intro-card-title {
+    font-size: 17.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--primary-brown);
+    margin-bottom: 10px;
+}
+
+.intro-card-green {
+    color: #1B5E20;
+    /* Deep Ayurvedic Green highlight */
+    font-weight: 700;
+}
+
+.intro-card-divider {
+    height: 1px;
+    background-color: rgba(62, 39, 35, 0.12);
+    margin: 10px 0 12px;
+}
+
+.intro-card-desc {
+    font-size: 14px;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.product-brand-name {
+    color: #792415;
+    font-weight: 700;
+}
+
+/* 3. Section Generic */
+.section {
+    padding: 20px 14px;
+}
+
+.section-title-wrap {
+    text-align: center;
+    margin-bottom: 22px;
+    padding: 0 4px;
+}
+
+.section-title-wrap h2 {
+    display: inline-block;
+    background-color: var(--primary-brown);
+    color: var(--gold);
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.35;
+    padding: 12px 26px;
+    border-radius: 28px;
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 4px 15px rgba(62, 39, 35, 0.16);
+    max-width: 96%;
+    margin: 0 auto;
+    letter-spacing: 0.3px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.section-title-wrap h2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(62, 39, 35, 0.22);
+}
+
+.gold-divider {
+    display: none;
+}
+
+/* Capsule Working Section */
+.capsule-working-section {
+    background-color: var(--bg-cream);
+}
+
+/* Product Spotlight Showcase (Matched to Reference Image) */
+.product-spotlight-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    margin: 8px auto 20px;
+    padding: 6px 10px 15px;
+    text-align: center;
+}
+
+.spotlight-brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: var(--primary-brown);
+    color: #FFFFFF;
+    font-size: 14.5px;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(62, 39, 35, 0.2);
+    border: 1.5px solid var(--gold);
+    float: left;
+    margin-left: 6px;
+    margin-bottom: 8px;
+}
+
+.pill-leaf {
+    font-size: 16px;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+/* Circular Pin Container */
+.spotlight-pin-container {
+    position: relative;
+    width: 250px;
+    margin: 12px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.spotlight-circle-frame {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    border: 9px solid var(--primary-brown);
+    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.25);
+    background-color: #FFFFFF;
+    z-index: 2;
+}
+
+.spotlight-product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.02);
+}
+
+/* Downward Pointer */
+.spotlight-pointer {
+    width: 0;
+    height: 0;
+    border-left: 24px solid transparent;
+    border-right: 24px solid transparent;
+    border-top: 32px solid var(--primary-brown);
+    margin-top: -6px;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.12));
+}
+
+/* 3D Pedestal Base / Shadow */
+.spotlight-pedestal-base {
+    width: 230px;
+    height: 20px;
+    border-radius: 50%;
+    margin: 6px auto 0;
+    background: radial-gradient(ellipse at center, rgba(62, 39, 35, 0.75) 0%, rgba(212, 160, 23, 0.5) 45%, rgba(62, 39, 35, 0.15) 70%, transparent 85%);
+    border-bottom: 2.5px solid var(--primary-brown);
+    box-shadow: 0 6px 14px rgba(62, 39, 35, 0.18);
+}
+
+.capsule-intro-card {
+    background: #FFFDF8;
+    border: 1px solid var(--border-gold);
+    border-left: 5px solid var(--gold);
+    border-radius: 10px;
+    padding: 13px 14px;
+    margin-bottom: 14px;
+}
+
+.capsule-main-text {
+    font-size: 14px;
+    color: var(--primary-brown);
+    line-height: 1.55;
+}
+
+.capsule-main-text strong {
+    color: #792415;
+    font-weight: 700;
+}
+
+.capsule-points-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.capsule-point-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #FFFFFF;
+    border: 1px solid rgba(212, 160, 23, 0.3);
+    border-radius: 10px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow-soft);
+}
+
+.point-leaf-icon {
+    font-size: 18px;
+    line-height: 1.4;
+    flex-shrink: 0;
+}
+
+.point-content p {
+    font-size: 13.5px;
+    color: var(--text-dark);
+    line-height: 1.5;
+}
+
+.point-content p strong {
+    color: var(--primary-brown);
+}
+
+/* 4. Symptoms Section (Infographic with Images 3.1, 3.2, 3.3, 3.4) */
+.symptoms-section {
+    background-color: var(--bg-cream);
+    padding: 24px 6px 38px;
+    border-top: 1px solid var(--border-gold);
+}
+
+.serpentine-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 24px;
+    position: relative;
+    padding-left: 2px;
+}
+
+.serpentine-item {
+    display: flex;
+    align-items: center;
+    position: relative;
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.serpentine-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Connecting track behind rows to create the continuous timeline */
+.serpentine-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 76px;
+    top: 50%;
+    width: 8px;
+    height: calc(100% + 32px);
+    background-color: var(--primary-brown);
+    z-index: 1;
+    border-radius: 4px;
+}
+
+/* Left Node Wrap */
+.symptom-node-wrap {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex-shrink: 0;
+    width: 164px;
+    z-index: 2;
+}
+
+/* Ultra Large & Zoomed Circular Node with User's Images (3.1, 3.2, 3.3, 3.4) */
+.symptom-img-circle {
+    width: 152px;
+    height: 152px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border: 4.5px solid var(--primary-brown);
+    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+    flex-shrink: 0;
+    transform: scale(0.92);
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.serpentine-item.visible .symptom-img-circle {
+    transform: scale(1);
+}
+
+.symptom-img-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.18);
+    /* Zooms in so face and lump details are crystal clear */
+}
+
+/* Dotted horizontal connector */
+.dot-connector {
+    flex: 1;
+    height: 2px;
+    border-bottom: 3.5px dotted var(--primary-brown);
+    margin-left: 4px;
+    margin-right: 2px;
+}
+
+/* Right rectangular cards */
+.symptom-card {
+    flex: 1;
+    background: #FFFFFF;
+    border: 2px solid rgba(212, 160, 23, 0.45);
+    border-radius: 16px;
+    padding: 18px 16px;
+    box-shadow: 2px 6px 18px rgba(62, 39, 35, 0.12);
+    min-height: 125px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.symptom-card p {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary-brown);
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* 5. Audience Section (Alternating Capsule & Circle Layout matching user reference) */
+.audience-section {
+    background-color: var(--bg-cream);
+    padding: 24px 12px 42px;
+    border-top: 1px solid var(--border-gold);
+}
+
+.capsule-grid-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+    width: 100%;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.capsule-flow-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    min-height: 136px;
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.capsule-flow-row.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Circle Box & Frame */
+.capsule-circle-box {
+    width: 136px;
+    height: 136px;
+    min-width: 136px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 3;
+}
+
+.circle-inner {
+    width: 136px;
+    height: 136px;
+    border-radius: 50%;
+    border: 3px solid var(--primary-brown);
+    overflow: hidden;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(62, 39, 35, 0.15);
+}
+
+.circle-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.circle-inner img.img-4-1 {
+    transform: scale(1.1);
+}
+
+/* Text Box */
+.capsule-text-box {
+    flex: 1;
+    min-height: 136px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.08);
+    position: relative;
+    z-index: 1;
+}
+
+.capsule-text-box p {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--primary-brown);
+    margin: 0;
+}
+
+/* Row 1 & 3: Text Left, Circle Right */
+.row-text-circle {
+    justify-content: flex-end;
+}
+
+.row-text-circle .capsule-text-box {
+    border-top: 3px solid var(--primary-brown);
+    border-bottom: 3px solid var(--primary-brown);
+    border-left: 3px solid var(--primary-brown);
+    border-right: none;
+    border-top-left-radius: 42px;
+    border-bottom-left-radius: 42px;
+    margin-right: -24px;
+    /* Extends inside circle perimeter seamlessly */
+    padding-right: 32px;
+    text-align: left;
+}
+
+/* Row 2 & 4: Circle Left, Text Right */
+.row-circle-text {
+    justify-content: flex-start;
+}
+
+.row-circle-text .capsule-text-box {
+    border-top: 3px solid var(--primary-brown);
+    border-bottom: 3px solid var(--primary-brown);
+    border-right: 3px solid var(--primary-brown);
+    border-left: none;
+    border-top-right-radius: 42px;
+    border-bottom-right-radius: 42px;
+    margin-left: -24px;
+    /* Extends inside circle perimeter seamlessly */
+    padding-left: 32px;
+    text-align: left;
+}
+
+/* Responsive adjustments for narrow screens */
+@media (max-width: 380px) {
+
+    .capsule-circle-box,
+    .circle-inner {
+        width: 120px;
+        height: 120px;
+        min-width: 120px;
+    }
+
+    .capsule-text-box {
+        min-height: 120px;
+        padding: 12px 14px;
+    }
+
+    .capsule-text-box p {
+        font-size: 14.5px;
+    }
+
+    .row-text-circle .capsule-text-box {
+        margin-right: -20px;
+        padding-right: 26px;
+    }
+
+    .row-circle-text .capsule-text-box {
+        margin-left: -20px;
+        padding-left: 26px;
+    }
+}
+
+/* 6. Treatment Effect: 3 Stages Section */
+.treatment-stages-section {
+    background-color: var(--bg-cream);
+    padding: 28px 12px 44px;
+    border-top: 1px solid var(--border-gold);
+}
+
+.stages-subtitle-badge {
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.stages-subtitle-badge span {
+    display: inline-block;
+    background: linear-gradient(135deg, #3E2723, #4E342E);
+    color: var(--gold);
+    font-size: 16.5px;
+    font-weight: 800;
+    padding: 8px 22px;
+    border-radius: 22px;
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
+    letter-spacing: 0.3px;
+}
+
+.stages-timeline {
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+    width: 100%;
+    max-width: 426px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stage-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #FFFFFF;
+    border: 3px solid var(--primary-brown);
+    border-radius: 22px;
+    padding: 16px 15px;
+    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.14);
+    position: relative;
+    min-height: 165px;
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.stage-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stage-img-wrap {
+    width: 146px;
+    height: 146px;
+    min-width: 146px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 3px solid var(--gold);
+    position: relative;
+    background: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.15);
+    flex-shrink: 0;
+}
+
+.stage-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.12);
+    /* Zooms in so arm and lump are front and center */
+}
+
+.stage-number-badge {
+    position: absolute;
+    bottom: 6px;
+    left: 6px;
+    background: rgba(62, 39, 35, 0.95);
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 10px;
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.stage-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stage-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--primary-brown);
+    margin: 0 0 8px 0;
+    line-height: 1.35;
+}
+
+.stage-desc {
+    font-size: 16.5px;
+    font-weight: 600;
+    color: #4A2E2B;
+    margin: 0;
+    line-height: 1.45;
+}
+
+/* Step Connector Line & Arrow */
+.stage-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    position: relative;
+}
+
+.stage-connector .connector-line {
+    width: 3.5px;
+    height: 100%;
+    background-color: var(--primary-brown);
+}
+
+.stage-connector .connector-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--gold);
+    color: #3E2723;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2.5px solid var(--primary-brown);
+    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.25);
+}
+
+@media (max-width: 380px) {
+    .stage-card {
+        padding: 12px;
+        gap: 12px;
+        min-height: 145px;
+    }
+
+    .stage-img-wrap {
+        width: 120px;
+        height: 120px;
+        min-width: 120px;
+    }
+
+    .stage-title {
+        font-size: 16.5px;
+    }
+
+    .stage-desc {
+        font-size: 14.5px;
+    }
+}
+
+/* Herbs Button (Smooth Scrolls to Herbs Section) */
+.herbs-toggle-wrapper {
+    margin: 22px auto 8px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.herbs-toggle-btn {
+    background: linear-gradient(135deg, #3E2723, #4E342E);
+    border: 2.5px solid var(--gold);
+    color: var(--gold);
+    font-size: 16px;
+    font-weight: 800;
+    font-family: inherit;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 18px rgba(62, 39, 35, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.herbs-toggle-btn:hover,
+.herbs-toggle-btn:active {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.3);
+    background: linear-gradient(135deg, #4E342E, #5D4037);
+    color: var(--gold);
+}
+
+.herbs-toggle-btn .btn-leaf {
+    font-size: 18px;
+}
+
+.herbs-toggle-btn .btn-arrow {
+    font-size: 14px;
+    font-weight: 900;
+    display: inline-block;
+}
+
+/* 7. Ayurvedic Herbs Section */
+.herbs-section {
+    background-color: var(--bg-cream);
+    padding: 28px 12px 48px;
+    border-top: 1px solid var(--border-gold);
+}
+
+.herbs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+    width: 100%;
+    max-width: 426px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.herb-card {
+    background: #FFFFFF;
+    border: 2.5px solid var(--primary-brown);
+    border-radius: 22px;
+    padding: 18px 12px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(62, 39, 35, 0.12);
+    position: relative;
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    will-change: opacity, transform;
+}
+
+.herb-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.herb-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.18);
+}
+
+.herb-img-circle {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--gold);
+    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.herb-img-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.08);
+}
+
+.herb-name {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary-brown);
+    margin: 12px 0 0 0;
+    line-height: 1.3;
+}
+
+@media (max-width: 380px) {
+    .herbs-grid {
+        gap: 10px;
+    }
+
+    .herb-card {
+        padding: 14px 8px 12px;
+    }
+
+    .herb-img-circle {
+        width: 105px;
+        height: 105px;
+    }
+
+    .herb-name {
+        font-size: 16px;
+    }
+
+    .herbs-toggle-btn {
+        font-size: 14.5px;
+        padding: 10px 18px;
+    }
+}
+
+/* 8. Trust & Transparency Section */
+.trust-section {
+    background-color: var(--bg-cream);
+    padding: 30px 14px 48px;
+    border-top: 1px solid var(--border-gold);
+}
+
+.trust-heading {
+    /* Inherits .section-title-wrap h2 3D pill badge styling */
+    color: var(--gold);
+}
+
+.trust-card {
+    background: #FFFFFF;
+    border: 2.5px solid var(--primary-brown);
+    border-radius: 22px;
+    padding: 22px 16px 18px;
+    box-shadow: 0 6px 24px rgba(62, 39, 35, 0.12);
+    max-width: 426px;
+    margin: 22px auto 0;
+}
+
+.trust-points-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.trust-point-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #FFFDF7;
+    border-left: 4.5px solid var(--gold);
+    border-top: 1px solid rgba(62, 39, 35, 0.1);
+    border-right: 1px solid rgba(62, 39, 35, 0.1);
+    border-bottom: 1px solid rgba(62, 39, 35, 0.1);
+    border-radius: 14px;
+    padding: 13px 15px;
+    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.05);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.trust-point-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.trust-bullet-icon {
+    font-size: 17px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.trust-text p {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--primary-brown);
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Trust Footer Note */
+.trust-footer-note {
+    background: linear-gradient(135deg, #3E2723, #4E342E);
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    padding: 15px 16px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.2);
+}
+
+.trust-shield-icon {
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.trust-footer-note p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: #FFF8E7;
+    margin: 0;
+}
+
+/* Trust Badges Row */
+.trust-badges-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    width: 100%;
+    max-width: 426px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.trust-badge-item {
+    flex: 1;
+    max-width: 95px;
+    height: 92px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    border: 2.5px solid var(--gold);
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trust-badge-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(62, 39, 35, 0.18);
+}
+
+.trust-badge-item img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    transform: scale(1.15);
+    /* Zooms the logo inside so text/emblem is crisp and big */
+}
+
+@media (max-width: 380px) {
+    .trust-card {
+        padding: 16px 12px;
+    }
+
+    .trust-point-item {
+        padding: 11px 12px;
+    }
+
+    .trust-text p {
+        font-size: 15px;
+    }
+
+    .trust-badges-row {
+        gap: 8px;
+    }
+
+    .trust-badge-item {
+        height: 76px;
+        padding: 6px;
+        border-radius: 14px;
+    }
+}
+
+/* ========================================================
+   9. Customer Reviews Section (Matched to Reference UI)
+   ======================================================== */
+.reviews-section {
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 22px;
+    width: 100%;
+    padding: 0 4px;
+}
+
+.review-card {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-gold);
+    border-left: 6px solid var(--gold);
+    /* Brand Theme Gold Accent Bar */
+    border-radius: 18px;
+    padding: 18px 16px;
+    box-shadow: 0 4px 18px rgba(62, 39, 35, 0.08);
+    position: relative;
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.review-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.review-card:hover {
+    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.14);
+}
+
+.review-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.reviewer-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviewer-avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 2.5px solid var(--gold);
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.15);
+    background: #F5F5F5;
+}
+
+.reviewer-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.reviewer-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.reviewer-name {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary-brown);
+    line-height: 1.25;
+    margin: 0;
+}
+
+.reviewer-location {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-top: 3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.reviewer-location .pin-icon {
+    font-size: 13px;
+}
+
+.verified-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8D6708;
+    background: rgba(212, 160, 23, 0.14);
+    padding: 4px 10px;
+    border-radius: 16px;
+    border: 1px solid rgba(212, 160, 23, 0.35);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.review-stars-row {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    margin: 10px 0 8px;
+}
+
+.review-star-gold {
+    color: var(--gold);
+    font-size: 18px;
+    line-height: 1;
+}
+
+.review-quote-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-dark);
+    margin: 0;
+    font-style: normal;
+}
+
+.review-quote-text strong {
+    font-weight: 800;
+    color: var(--primary-brown);
+}
+
+@media (max-width: 380px) {
+    .section-title-wrap h2 {
+        font-size: 17.5px;
+        padding: 10px 18px;
+        border-radius: 24px;
+        box-shadow: 0 3px 10px rgba(62, 39, 35, 0.14);
+    }
+
+    .review-card {
+        padding: 14px 12px;
+    }
+
+    .reviewer-avatar {
+        width: 50px;
+        height: 50px;
+    }
+
+    .reviewer-name {
+        font-size: 16.5px;
+    }
+
+    .verified-badge {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+
+    .review-quote-text {
+        font-size: 14px;
+    }
+
+    .reviews-list {
+        gap: 15px;
+    }
+}
+
+/* ========================================================
+   10. Lead Form Section
+   ======================================================== */
+.lead-form-section {
+    padding-top: 25px;
+    padding-bottom: 30px;
+    background-color: var(--bg-cream);
+}
+
+.lead-form-card {
+    background: #FFFFFF;
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    padding: 24px 20px;
+    box-shadow: 0 6px 25px rgba(62, 39, 35, 0.12);
+    max-width: 426px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.lead-form-subtext {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--primary-brown);
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 22px;
+    background: rgba(212, 160, 23, 0.1);
+    padding: 12px 14px;
+    border-radius: 12px;
+    border-left: 4px solid var(--gold);
+}
+
+.lead-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+    width: 100%;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary-brown);
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    font-size: 15.5px;
+    font-family: inherit;
+    color: var(--text-dark);
+    background: #FFFDF7;
+    border: 1.5px solid rgba(62, 39, 35, 0.28);
+    border-radius: 12px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    display: block;
+}
+
+.form-group input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
+    background: #FFFFFF;
+}
+
+.form-group input::placeholder {
+    color: #9E9E9E;
+    font-size: 14.5px;
+}
+
+.lead-submit-btn {
+    width: 100%;
+    height: 52px;
+    background: linear-gradient(135deg, #D4A017 0%, #B38600 100%);
+    color: #FFFFFF;
+    font-size: 17.5px;
+    font-weight: 800;
+    font-family: inherit;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(179, 134, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.lead-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(179, 134, 0, 0.45);
+    filter: brightness(1.05);
+}
+
+.lead-submit-btn:active {
+    transform: translateY(0);
+}
+
+.form-success-box {
+    text-align: center;
+    padding: 24px 16px;
+    background: #F1F8E9;
+    border: 2px solid #66BB6A;
+    border-radius: 16px;
+    margin-top: 10px;
+}
+
+.form-success-box .success-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: #2E7D32;
+    color: #FFFFFF;
+    font-size: 26px;
+    font-weight: 800;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.form-success-box h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1B5E20;
+    margin-bottom: 8px;
+}
+
+.form-success-box p {
+    font-size: 15px;
+    color: #33691E;
+    line-height: 1.5;
+}
+
+/* ========================================================
+   11. Frequently Asked Questions (FAQ) Section
+   ======================================================== */
+.faq-section {
+    padding-top: 25px;
+    padding-bottom: 30px;
+    background-color: var(--bg-cream);
+}
+
+.faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 426px;
+    margin: 0 auto;
+    padding: 0 4px;
+    box-sizing: border-box;
+}
+
+.accordion-item {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-gold);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(62, 39, 35, 0.06);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.accordion-item.active {
+    border-color: var(--gold);
+    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
+}
+
+.accordion-header {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 16px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    color: var(--primary-brown);
+    box-sizing: border-box;
+}
+
+.accordion-title {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+    color: var(--primary-brown);
+}
+
+.accordion-icon {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold);
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(212, 160, 23, 0.12);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, color 0.3s ease;
+}
+
+.accordion-item.active .accordion-icon {
+    transform: rotate(45deg);
+    background-color: var(--gold);
+    color: #FFFFFF;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 16px;
+    background: #FFFDF9;
+    box-sizing: border-box;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 400px;
+    padding: 0 16px 18px;
+    border-top: 1px dashed rgba(212, 160, 23, 0.3);
+}
+
+.accordion-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-dark);
+    margin-top: 12px;
+}
+
+/* ========================================================
+   12. Disclaimer / Footer
+   ======================================================== */
+.page-footer {
+    padding: 24px 14px 40px;
+    background-color: var(--bg-cream);
+}
+
+.disclaimer-card {
+    background: rgba(62, 39, 35, 0.05);
+    border: 1px solid rgba(62, 39, 35, 0.12);
+    border-radius: 14px;
+    padding: 16px;
+    max-width: 426px;
+    margin: 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.disclaimer-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--primary-brown);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.disclaimer-card p {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+@media (max-width: 380px) {
+    .lead-form-card {
+        padding: 18px 14px;
+    }
+    .accordion-header {
+        padding: 14px 12px;
+    }
+    .accordion-title {
+        font-size: 15px;
+    }
+    .accordion-content p {
+        font-size: 14px;
+    }
+}
