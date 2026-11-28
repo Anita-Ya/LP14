@@ -572,11 +572,128 @@
 
         <!-- Disclaimer / Footer -->
         <footer class="page-footer">
-            <div class="disclaimer-card">
-                <div class="disclaimer-title">Disclaimer</div>
-                <p>GathHeal is a dietary supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.</p>
+            <div class="footer-links-row">
+                <a href="#privacy" class="policy-link" data-policy="privacy">Privacy Policy</a>
+                <span class="footer-link-divider">|</span>
+                <a href="#terms" class="policy-link" data-policy="terms">Terms & Conditions</a>
+                <span class="footer-link-divider">|</span>
+                <a href="#shipping" class="policy-link" data-policy="shipping">Shipping Policy</a>
+                <span class="footer-link-divider">|</span>
+                <a href="#cancellation" class="policy-link" data-policy="cancellation">Cancellation Policy</a>
+                <span class="footer-link-divider">|</span>
+                <a href="#legal" class="policy-link" data-policy="legal">Legal Disclaimer</a>
+            </div>
+            <div class="disclaimer-muted">
+                <p>Disclaimer – GathHeal is a dietary supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.</p>
             </div>
         </footer>
+
+        <!-- Floating Sticky Bottom CTA Bar -->
+        <div class="floating-cta-bar" id="floatingCtaBar">
+            <div class="floating-cta-content">
+                <div class="floating-product-thumb">
+                    <img src="images/product.avif" alt="GathHeal Capsule">
+                </div>
+                <div class="floating-product-info">
+                    <span class="floating-title">GathHeal</span>
+                    <span class="floating-subtitle">Recovery & Daily Support</span>
+                </div>
+                <a href="#lead-form" class="floating-order-btn">Order →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Policy Popup Modal (Exactly Matching Reference Images) -->
+    <div class="policy-modal-overlay" id="policyModalOverlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="policy-modal-card">
+            <button type="button" class="policy-modal-close" id="policyModalClose" aria-label="Close modal">&times;</button>
+            
+            <!-- 1. Privacy Policy -->
+            <div class="policy-modal-pane" id="policy-privacy">
+                <h3 class="policy-modal-title">Privacy Policy</h3>
+                <span class="policy-modal-badge">Last updated: June 2026</span>
+                <p class="policy-modal-intro">GathHeal आपकी personal information की सुरक्षा को सर्वोच्च प्राथमिकता देता है। जब आप order करते हैं तो हम निम्नलिखित जानकारी एकत्र करते हैं:</p>
+                <ul class="policy-modal-list">
+                    <li>नाम, मोबाइल नंबर और delivery address</li>
+                    <li>Payment details (encrypted और secure)</li>
+                    <li>Order history और purchase records</li>
+                </ul>
+                <div class="policy-highlight-box">
+                    आपकी जानकारी किसी third-party को नहीं बेची जाती। इसका उपयोग केवल order processing और delivery के लिए किया जाता है।
+                </div>
+                <p class="policy-modal-footer-note">हम industry-standard SSL encryption का उपयोग करते हैं। किसी भी privacy concern के लिए हमसे contact करें।</p>
+            </div>
+
+            <!-- 2. Terms & Conditions -->
+            <div class="policy-modal-pane" id="policy-terms">
+                <h3 class="policy-modal-title">Terms & Conditions</h3>
+                <span class="policy-modal-badge">Please read carefully</span>
+                <p class="policy-modal-intro">GathHeal का उपयोग करके आप इन terms से सहमत होते हैं:</p>
+                <ul class="policy-modal-list">
+                    <li>Product results व्यक्ति-दर-व्यक्ति अलग हो सकते हैं</li>
+                    <li>यह product किसी बीमारी का इलाज नहीं है — wellness supplement है</li>
+                    <li>18 वर्ष से कम आयु के व्यक्ति बिना guardian consent के order न करें</li>
+                    <li>Fake/fraudulent orders के लिए legal action लिया जा सकता है</li>
+                    <li>Product images केवल representation के लिए हैं</li>
+                </ul>
+                <div class="policy-highlight-box">
+                    GathHeal किसी भी समय बिना prior notice के prices, offers या terms बदलने का अधिकार रखता है।
+                </div>
+            </div>
+
+            <!-- 3. Shipping Policy -->
+            <div class="policy-modal-pane" id="policy-shipping">
+                <h3 class="policy-modal-title">Shipping Policy</h3>
+                <span class="policy-modal-badge">Free Delivery All India</span>
+                <p class="policy-modal-intro">हम पूरे India में FREE shipping प्रदान करते हैं। Delivery timeline:</p>
+                <ul class="policy-modal-list">
+                    <li>Metro cities (Delhi, Mumbai, Bengaluru): 3–5 business days</li>
+                    <li>Tier-2 / Tier-3 cities: 5–7 business days</li>
+                    <li>Remote / rural areas: 7–10 business days</li>
+                </ul>
+                <div class="policy-highlight-box">
+                    Order confirm होने के 24–48 घंटे के अंदर tracking number SMS/WhatsApp पर भेजा जाएगा।
+                </div>
+                <ul class="policy-modal-list">
+                    <li>Delivery attempt 3 बार की जाएगी — उसके बाद order वापस आ जाएगा</li>
+                    <li>Incorrect address की जिम्मेदारी customer की होगी</li>
+                </ul>
+            </div>
+
+            <!-- 4. Cancellation Policy -->
+            <div class="policy-modal-pane" id="policy-cancellation">
+                <h3 class="policy-modal-title">Cancellation Policy</h3>
+                <span class="policy-modal-badge">7-Day Easy Return</span>
+                <p class="policy-modal-intro">आप order confirm होने के 24 घंटे के अंदर cancellation request कर सकते हैं।</p>
+                <ul class="policy-modal-list">
+                    <li>Order dispatch होने के बाद cancellation संभव नहीं</li>
+                    <li>Damaged या wrong product मिलने पर 7 दिन के अंदर complaint करें</li>
+                    <li>Opened/used products return नहीं किए जाएंगे</li>
+                    <li>Refund 5–7 business days में original payment method पर</li>
+                </ul>
+                <div class="policy-highlight-box">
+                    Return के लिए product original packaging में होना ज़रूरी है। Unboxing video होने पर claim जल्दी process होता है।
+                </div>
+            </div>
+
+            <!-- 5. Legal Disclaimer -->
+            <div class="policy-modal-pane" id="policy-legal">
+                <h3 class="policy-modal-title">Legal Disclaimer</h3>
+                <span class="policy-modal-badge">Important Notice</span>
+                <p class="policy-modal-intro">GathHeal एक natural wellness supplement है। इस product के बारे में निम्नलिखित बातें ध्यान में रखें:</p>
+                <ul class="policy-modal-list">
+                    <li>यह product किसी भी बीमारी का diagnosis, treatment, cure या prevention नहीं करता</li>
+                    <li>Results individual to individual अलग हो सकते हैं</li>
+                    <li>यह product FSSAI guidelines के अनुसार एक food supplement है, drug नहीं</li>
+                    <li>किसी भी medical condition में उपयोग से पहले doctor से परामर्श करें</li>
+                    <li>Pregnant, nursing women या किसी chronic illness वाले व्यक्ति पहले physician से consult करें</li>
+                </ul>
+                <div class="policy-highlight-box">
+                    Website पर दिए गए statements को Food & Drug Administration द्वारा evaluate नहीं किया गया है। यह product किसी disease को diagnose, treat, cure या prevent करने के लिए नहीं है।
+                </div>
+                <p class="policy-modal-extra-note">Product की images, descriptions और testimonials केवल illustrative purpose के लिए हैं। GathHeal किसी भी indirect या consequential loss के लिए उत्तरदायी नहीं है। Your information is being collected with your consent. In this form, we only collect your name, mobile number, and basic contact details so our team can contact you and provide guidance about the information/service you requested. We do not ask for any bank details, OTP, card number, UPI PIN, or any kind of financial information. You are sharing this information voluntarily. Your details will be kept secure and used only for contact and service-related purposes.</p>
+            </div>
+        </div>
     </div>
 
     <script src="script.js"></script>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You For Your Order | GathHeal</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rozha+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-brown: #3E2723;
+            --secondary-brown: #5D4037;
+            --accent-gold: #D4A017;
+            --gold-light: #FFD54F;
+            --bg-cream: #FFF8E7;
+            --border-gold: #E6C687;
+            --text-dark: #2A1810;
+            --text-muted: #5D4037;
+            --success-green: #2E7D32;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #261612;
+            color: var(--text-dark);
+            line-height: 1.5;
+            display: flex;
+            justify-content: center;
+        }
+
+        .thankyou-container {
+            width: 100%;
+            max-width: 450px;
+            background-color: var(--bg-cream);
+            min-height: 100vh;
+            padding: 20px 14px 40px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        /* Top Header Badge */
+        .top-badge-wrapper {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .thankyou-top-badge {
+            display: inline-block;
+            background: var(--primary-brown);
+            border: 2px solid var(--accent-gold);
+            color: #FFFFFF;
+            font-size: 18px;
+            font-weight: 800;
+            padding: 10px 24px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.25);
+        }
+
+        /* Main Product Card */
+        .product-card {
+            background: #FFFFFF;
+            border: 1.5px solid var(--border-gold);
+            border-radius: 20px;
+            padding: 22px 16px 20px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(62, 39, 35, 0.08);
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .product-title {
+            color: var(--primary-brown);
+            font-size: 22px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .product-subtitle {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-muted);
+            line-height: 1.45;
+            margin-bottom: 18px;
+            max-width: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .product-visual-area {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0 18px;
+            min-height: 220px;
+        }
+
+        /* Delivery Route & Truck Graphic */
+        .delivery-visual {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 2;
+        }
+
+        .product-img {
+            max-width: 200px;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+            border-radius: 12px;
+        }
+
+        /* Order Confirmed / Order Now Button */
+        .order-confirmed-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-gold);
+            color: var(--primary-brown);
+            font-size: 18px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 12px 36px;
+            border-radius: 40px;
+            box-shadow: 0 6px 22px rgba(212, 160, 23, 0.45);
+            line-height: 1.2;
+            text-align: center;
+            margin-top: 6px;
+        }
+
+        /* Congratulations Section */
+        .congrats-section {
+            text-align: center;
+            margin-bottom: 24px;
+            padding: 0 4px;
+        }
+
+        .congrats-heading {
+            font-size: 21px;
+            font-weight: 900;
+            color: #1A1A1A;
+            margin-bottom: 10px;
+            line-height: 1.35;
+        }
+
+        .congrats-subheading {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: var(--success-green);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .congrats-text {
+            font-size: 14.5px;
+            color: #4A3B32;
+            line-height: 1.55;
+            font-weight: 500;
+        }
+
+        /* Next Steps Section */
+        .next-steps-section {
+            margin-bottom: 24px;
+        }
+
+        .steps-header-badge {
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        .steps-header-badge span {
+            display: inline-block;
+            background: var(--primary-brown);
+            border: 2px solid var(--accent-gold);
+            color: #FFFFFF;
+            font-size: 17.5px;
+            font-weight: 800;
+            padding: 9px 26px;
+            border-radius: 30px;
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.2);
+        }
+
+        .steps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 0 4px;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 14px;
+            line-height: 1.55;
+            color: #2D3748;
+        }
+
+        .step-checkbox {
+            width: 24px;
+            height: 24px;
+            background: #22C55E;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-weight: 900;
+            font-size: 14px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            box-shadow: 0 2px 6px rgba(34, 197, 94, 0.35);
+        }
+
+        .step-text strong {
+            color: var(--success-green);
+            font-weight: 800;
+            font-size: 14.5px;
+        }
+
+        /* Reassurance Section */
+        .reassurance-section {
+            text-align: center;
+            margin: 26px 0 22px;
+            padding: 0 6px;
+        }
+
+        .reassurance-text {
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: #3E2723;
+            margin-bottom: 16px;
+        }
+
+        .reassurance-text strong {
+            color: var(--success-green);
+            font-weight: 800;
+        }
+
+        .punchline {
+            font-size: 21px;
+            font-weight: 900;
+            color: #1A1A1A;
+            margin-bottom: 22px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Home Button */
+        .home-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--primary-brown);
+            border: 2px solid var(--accent-gold);
+            color: #FFFFFF;
+            font-size: 17px;
+            font-weight: 800;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 40px;
+            box-shadow: 0 8px 24px rgba(62, 39, 35, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+            max-width: 360px;
+            margin: 0 auto;
+        }
+
+        .home-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.08);
+            box-shadow: 0 10px 28px rgba(62, 39, 35, 0.45);
+        }
+
+        /* Footer Disclaimer */
+        .footer-disclaimer {
+            margin-top: 32px;
+            padding-top: 18px;
+            border-top: 1px dashed rgba(62, 39, 35, 0.18);
+            text-align: center;
+        }
+
+        .footer-disclaimer p {
+            font-size: 11px;
+            line-height: 1.5;
+            color: rgba(62, 39, 35, 0.42);
+        }
+
+        .footer-disclaimer strong {
+            color: rgba(62, 39, 35, 0.55);
+        }
+    </style>
+</head>
+<body>
+    <main class="thankyou-container">
+        <!-- Top Header Badge -->
+        <div class="top-badge-wrapper">
+            <h1 class="thankyou-top-badge">Thank You For Order Now!</h1>
+        </div>
+
+        <!-- Main Product Card -->
+        <section class="product-card" aria-label="Order Product Details">
+            <h2 class="product-title">GATHHEAL CAPSULE</h2>
+            <p class="product-subtitle">Supports Natural Lipoma Care, Promotes Healthy Metabolism – Naturally, Safely.</p>
+
+            <div class="product-visual-area">
+                <!-- Delivery Pin & Truck Visual Graphic -->
+                <div class="delivery-visual" aria-hidden="true">
+                    <svg width="68" height="120" viewBox="0 0 68 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Map Pin -->
+                        <path d="M26 4C18.268 4 12 10.268 12 18C12 28.5 26 42 26 42C26 42 40 28.5 40 18C40 10.268 33.732 4 26 4Z" fill="#1E88E5"/>
+                        <circle cx="26" cy="18" r="5" fill="#FFFFFF"/>
+                        <!-- Curved Route Line -->
+                        <path d="M26 42C26 58 48 64 48 76C48 88 28 92 28 98" stroke="#00897B" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 3"/>
+                        <!-- Delivery Truck -->
+                        <g transform="translate(4, 88)">
+                            <rect x="2" y="10" width="30" height="18" rx="3" fill="#FB8C00"/>
+                            <path d="M32 16H42L48 22V28H32V16Z" fill="#FFA726"/>
+                            <rect x="35" y="18" width="6" height="5" rx="1" fill="#FFFFFF" fill-opacity="0.8"/>
+                            <circle cx="10" cy="28" r="4.5" fill="#37474F"/>
+                            <circle cx="10" cy="28" r="2" fill="#ECEFF1"/>
+                            <circle cx="38" cy="28" r="4.5" fill="#37474F"/>
+                            <circle cx="38" cy="28" r="2" fill="#ECEFF1"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Product Bottle Image -->
+                <img src="images/product.avif" alt="GathHeal Ayurvedic Capsule" class="product-img">
+            </div>
+
+            <!-- Order Confirmed Button -->
+            <div>
+                <div class="order-confirmed-pill">
+                    ORDER CONFIRMED
+                </div>
+            </div>
+        </section>
+
+        <!-- Confirmation Text Section -->
+        <section class="congrats-section">
+            <h2 class="congrats-heading">आपका ऑर्डर सफलतापूर्वक प्लेस हो गया है!</h2>
+            <p class="congrats-subheading">GathHeal पर भरोसा जताने के लिए आपका दिल से धन्यवाद!</p>
+            <p class="congrats-text">अब आपकी गाँठ / लिपोमा से राहत की नई यात्रा शुरू हो चुकी है – और इसमें हर कदम पर हम आपके साथ हैं।</p>
+        </section>
+
+        <!-- Next Steps Section -->
+        <section class="next-steps-section">
+            <div class="steps-header-badge">
+                <span>अब आगे क्या होगा?</span>
+            </div>
+
+            <div class="steps-list">
+                <!-- Step 1 -->
+                <div class="step-item">
+                    <div class="step-checkbox" aria-hidden="true">✓</div>
+                    <div class="step-text">
+                        <strong>ऑर्डर अपडेट्स</strong> – आपको SMS और कॉल/व्हाट्सएप के माध्यम से आपके ऑर्डर की पूरी जानकारी और ट्रैकिंग लिंक भेजा जाएगा। हर स्टेप की जानकारी आपको समय पर मिलती रहेगी।
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-item">
+                    <div class="step-checkbox" aria-hidden="true">✓</div>
+                    <div class="step-text">
+                        <strong>तेज़ डिलीवरी प्रोसेस</strong> – आपका ऑर्डर 24 घंटों के भीतर डिस्पैच किया जाएगा और 3-7 कार्यदिवसों में सुरक्षित रूप से आपके घर पहुंचेगा।
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-item">
+                    <div class="step-checkbox" aria-hidden="true">✓</div>
+                    <div class="step-text">
+                        <strong>फ्री हेल्थ गाइड</strong> – हम आपके साथ एक “Lipoma & Wellness Diet Support Guide” और आयुर्वेद विशेषज्ञों के कुछ खास निर्देश भेज रहे हैं – ताकि आपको जल्दी और असरदार फायदा मिल सके।
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="step-item">
+                    <div class="step-checkbox" aria-hidden="true">✓</div>
+                    <div class="step-text">
+                        <strong>अलर्ट्स और ऑफ़र</strong> – भविष्य में हेल्थ टिप्स, प्रोडक्ट अपडेट्स और एक्सक्लूसिव ऑफर्स पाने के लिए कृपया हमारे SMS और व्हाट्सएप नोटिफिकेशन्स चेक करते रहें।
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reassurance & Punchline -->
+        <section class="reassurance-section">
+            <p class="reassurance-text">
+                अब परेशानी नहीं, सिर्फ़ सुकून। <strong>GathHeal</strong> के साथ आपका जीवन फिर से सामान्य, स्वस्थ और संतुलित बनने की ओर बढ़ रहा है। हमें खुशी है कि आपने अपने स्वास्थ्य में बदलाव लाने के लिए हमें चुना।
+            </p>
+            <div class="punchline">
+                आपका भरोसा – हमारी ज़िम्मेदारी।
+            </div>
+
+            <a href="index.html" class="home-btn">
+                ← होमपेज पर वापस जाएं
+            </a>
+        </section>
+
+        <!-- Subtle Footer Disclaimer -->
+        <footer class="footer-disclaimer">
+            <p><strong>Disclaimer</strong> – GathHeal is a dietary supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.</p>
+        </footer>
+    </main>
+</body>
+</html>

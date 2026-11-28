@@ -1477,34 +1477,49 @@ body {
    12. Disclaimer / Footer
    ======================================================== */
 .page-footer {
-    padding: 24px 14px 40px;
+    padding: 24px 14px 95px;
     background-color: var(--bg-cream);
+    text-align: center;
 }
 
-.disclaimer-card {
-    background: rgba(62, 39, 35, 0.05);
-    border: 1px solid rgba(62, 39, 35, 0.12);
-    border-radius: 14px;
-    padding: 16px;
+.footer-links-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px 8px;
+    margin-bottom: 14px;
+    padding: 0 4px;
+}
+
+.footer-links-row a {
+    color: #D81B60;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: underline;
+    transition: opacity 0.2s ease;
+}
+
+.footer-links-row a:hover {
+    opacity: 0.8;
+}
+
+.footer-link-divider {
+    color: #D81B60;
+    font-size: 12px;
+    user-select: none;
+}
+
+.disclaimer-muted {
     max-width: 426px;
     margin: 0 auto;
-    text-align: center;
-    box-sizing: border-box;
+    padding: 0 8px;
 }
 
-.disclaimer-title {
-    font-size: 13.5px;
-    font-weight: 800;
-    color: var(--primary-brown);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 6px;
-}
-
-.disclaimer-card p {
-    font-size: 12.5px;
-    line-height: 1.55;
-    color: var(--text-muted);
+.disclaimer-muted p {
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: rgba(62, 39, 35, 0.38);
     margin: 0;
 }
 
@@ -1512,13 +1527,326 @@ body {
     .lead-form-card {
         padding: 18px 14px;
     }
+
     .accordion-header {
         padding: 14px 12px;
     }
+
     .accordion-title {
         font-size: 15px;
     }
+
     .accordion-content p {
         font-size: 14px;
     }
+}
+
+/* ========================================================
+   Floating Sticky Bottom CTA Bar (Dark Brown + Gold + Cream)
+   ======================================================== */
+.floating-cta-bar {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 24px);
+    max-width: 426px;
+    z-index: 9999;
+}
+
+.floating-cta-content {
+    background: #3E2723; /* Primary: Dark Brown */
+    border: 1.5px solid #D4A017; /* Accent / CTA: Gold */
+    border-radius: 40px;
+    padding: 7px 10px 7px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.45);
+}
+
+.floating-product-thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #2D4A22;
+    border: 2px solid #FFFFFF;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.floating-product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transform: scale(1.15);
+}
+
+.floating-product-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.floating-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.floating-subtitle {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #D4A017; /* Accent / Gold */
+    line-height: 1.25;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.floating-order-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #D4A017; /* Accent / CTA: Gold */
+    color: #3E2723; /* Primary: Dark Brown */
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 16px rgba(212, 160, 23, 0.45);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    cursor: pointer;
+}
+
+.floating-order-btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(212, 160, 23, 0.65);
+    filter: brightness(1.08);
+}
+
+.floating-order-btn:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* Page container bottom clearance so floating bar doesn't obscure content */
+.page-container {
+    padding-bottom: 95px;
+}
+
+@media (max-width: 380px) {
+    .floating-cta-bar {
+        bottom: 10px;
+        width: calc(100% - 16px);
+    }
+
+    .floating-product-thumb {
+        width: 44px;
+        height: 44px;
+    }
+
+    .floating-title {
+        font-size: 15px;
+    }
+
+    .floating-subtitle {
+        font-size: 11px;
+    }
+
+    .floating-order-btn {
+        padding: 9px 18px;
+        font-size: 15px;
+    }
+}
+
+/* ========================================================
+   Policy Popups / Modals (Matched to Reference Images)
+   ======================================================== */
+.policy-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-sizing: border-box;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.policy-modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.policy-modal-card {
+    background: #FFFFFF;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 410px;
+    max-height: 84vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 24px 20px 22px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+    position: relative;
+    box-sizing: border-box;
+    transform: scale(0.94);
+    transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.policy-modal-overlay.active .policy-modal-card {
+    transform: scale(1);
+}
+
+/* Custom smooth scrollbar */
+.policy-modal-card::-webkit-scrollbar {
+    width: 6px;
+}
+
+.policy-modal-card::-webkit-scrollbar-track {
+    background: #F1F1F1;
+    border-radius: 4px;
+}
+
+.policy-modal-card::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 4px;
+}
+
+.policy-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #FCE4EC;
+    color: #D81B60;
+    border: none;
+    font-size: 22px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    z-index: 2;
+}
+
+.policy-modal-close:hover {
+    background: #F8BBD0;
+    transform: scale(1.08);
+}
+
+.policy-modal-pane {
+    display: none;
+}
+
+.policy-modal-pane.active {
+    display: block;
+}
+
+.policy-modal-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: #1A1A1A;
+    margin: 0 0 8px;
+    line-height: 1.25;
+    padding-right: 36px;
+}
+
+.policy-modal-badge {
+    display: inline-block;
+    background: #FCE4EC;
+    color: #D81B60;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.policy-modal-intro {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #2D3748;
+    margin: 0 0 12px;
+}
+
+.policy-modal-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 14px;
+}
+
+.policy-modal-list li {
+    position: relative;
+    padding: 8px 0 8px 18px;
+    border-bottom: 1px dashed #F8BBD0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #2D3748;
+}
+
+.policy-modal-list li:last-child {
+    border-bottom: none;
+}
+
+.policy-modal-list li::before {
+    content: "•";
+    position: absolute;
+    left: 2px;
+    top: 7px;
+    color: #F06292;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.policy-highlight-box {
+    background: #FCE4EC;
+    border-left: 4px solid #F06292;
+    border-radius: 6px;
+    padding: 11px 13px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #2D3748;
+    margin: 14px 0;
+}
+
+.policy-modal-footer-note {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #4A5568;
+    margin: 12px 0 0;
+}
+
+.policy-modal-extra-note {
+    font-size: 12px;
+    line-height: 1.55;
+    color: #555555;
+    margin: 12px 0 0;
 }

@@ -139,14 +139,10 @@ function initOrderForm() {
             submitBtn.innerHTML = 'कृपया प्रतीक्षा करें... ⏳';
         }
 
-        // Simulate order submission
+        // Simulate order submission and redirect to thank you page
         setTimeout(() => {
-            orderForm.style.display = 'none';
-            if (successMessage) {
-                successMessage.style.display = 'block';
-                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
-        }, 1000);
+            window.location.href = 'thankyou.html';
+        }, 800);
     });
 }
 
@@ -333,6 +329,58 @@ function initScrollAnimations() {
     }
 }
 
+// Policy Modal Logic (Privacy, Terms, Shipping, Cancellation, Legal Disclaimer)
+function initPolicyModals() {
+    const modalOverlay = document.getElementById('policyModalOverlay');
+    const closeBtn = document.getElementById('policyModalClose');
+    const policyLinks = document.querySelectorAll('.policy-link');
+    const panes = document.querySelectorAll('.policy-modal-pane');
+    if (!modalOverlay || !closeBtn || !policyLinks.length) return;
+
+    function openPolicy(policyId) {
+        panes.forEach(pane => {
+            pane.classList.remove('active');
+        });
+        const targetPane = document.getElementById(`policy-${policyId}`);
+        if (targetPane) {
+            targetPane.classList.add('active');
+            modalOverlay.classList.add('active');
+            modalOverlay.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden'; // prevent background scrolling
+            const card = modalOverlay.querySelector('.policy-modal-card');
+            if (card) card.scrollTop = 0;
+        }
+    }
+
+    function closePolicy() {
+        modalOverlay.classList.remove('active');
+        modalOverlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    policyLinks.forEach(link => {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+            const policy = this.getAttribute('data-policy');
+            if (policy) openPolicy(policy);
+        });
+    });
+
+    closeBtn.addEventListener('click', closePolicy);
+
+    modalOverlay.addEventListener('click', function (e) {
+        if (e.target === modalOverlay) {
+            closePolicy();
+        }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
+            closePolicy();
+        }
+    });
+}
+
 // Initialize on DOM load
 document.addEventListener('DOMContentLoaded', () => {
     startCountdown();
@@ -340,4 +388,5 @@ document.addEventListener('DOMContentLoaded', () => {
     initOrderForm();
     initSmoothScroll();
     initScrollAnimations();
+    initPolicyModals();
 });
