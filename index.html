@@ -209,21 +209,21 @@ body {
 /* Circular Pin Container */
 .spotlight-pin-container {
     position: relative;
-    width: 250px;
-    margin: 12px auto 0;
+    width: 300px;
+    margin: 10px auto 0;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
 .spotlight-circle-frame {
-    width: 240px;
-    height: 240px;
+    width: 290px;
+    height: 290px;
     border-radius: 50%;
     overflow: hidden;
     position: relative;
-    border: 9px solid var(--primary-brown);
-    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.25);
+    border: 6px solid var(--primary-brown);
+    box-shadow: 0 0 0 2px var(--gold), 0 10px 28px rgba(62, 39, 35, 0.28);
     background-color: #FFFFFF;
     z-index: 2;
 }
@@ -232,8 +232,10 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center 48%;
     display: block;
-    transform: scale(1.02);
+    transform: scale(1.2);
+    image-rendering: -webkit-optimize-contrast;
 }
 
 /* Downward Pointer */
@@ -2449,7 +2451,7 @@ body {
                 </div>
                 <div class="floating-product-info">
                     <span class="floating-title">GathHeal</span>
-                    <span class="floating-subtitle">Recovery & Daily Support</span>
+                    <span class="floating-subtitle">Free Delivery · COD Available</span>
                 </div>
                 <a href="#lead-form" class="floating-order-btn">Order →</a>
             </div>
