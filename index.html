@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="hi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -7,9 +8,11 @@
     <!-- Google Fonts: Hind / Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
     <style>
-/* ========================================================
+        /* ========================================================
    Theme: Premium Ayurvedic (Dark Brown + Gold + Cream)
    Primary: #3E2723 (Dark Brown)
    Accent / CTA: #D4A017 (Gold)
@@ -17,1860 +20,1866 @@
    Max-width: 450px (Mobile-First)
    ======================================================== */
 
-:root {
-    --primary-brown: #3E2723;
-    --primary-brown-light: #5D4037;
-    --primary-brown-dark: #271612;
-    --gold: #D4A017;
-    --gold-light: #F3CA65;
-    --gold-dark: #B38600;
-    --bg-cream: #FFF8E7;
-    --card-cream: #FFFDF7;
-    --border-gold: rgba(212, 160, 23, 0.35);
-    --text-dark: #3E2723;
-    --text-muted: #5D4037;
-    --white: #FFFFFF;
-    --shadow-soft: 0 4px 15px rgba(62, 39, 35, 0.08);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
-}
-
-html {
-    scroll-behavior: smooth;
-    background-color: #EDE4D1;
-    /* Outer frame on desktop */
-}
-
-body {
-    font-family: 'Hind', 'Poppins', sans-serif;
-    color: var(--text-dark);
-    background-color: #EDE4D1;
-    line-height: 1.5;
-    font-size: 15px;
-}
-
-/* Mobile-first Container (Max 450px) */
-.page-container {
-    max-width: 450px;
-    margin: 0 auto;
-    background-color: var(--bg-cream);
-    min-height: 100vh;
-    box-shadow: 0 0 25px rgba(62, 39, 35, 0.15);
-    position: relative;
-    padding-bottom: 30px;
-    overflow-x: hidden;
-}
-
-/* 1. Banner Image */
-.hero-image-wrapper {
-    width: 100%;
-    position: relative;
-    background-color: var(--bg-cream);
-    overflow: hidden;
-    border-bottom: 2px solid var(--gold);
-}
-
-.hero-img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
-
-/* 2. Banner Under Card (Matched to Reference Image) */
-.banner-intro-card {
-    background: #FFFFFF;
-    border: 1px solid rgba(62, 39, 35, 0.15);
-    border-left: 6px solid #4A1515;
-    /* Deep reddish brown accent like reference */
-    border-radius: 12px;
-    margin: 16px 14px 14px;
-    padding: 16px 15px;
-    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.08);
-    position: relative;
-    text-align: left;
-}
-
-.intro-card-title {
-    font-size: 17.5px;
-    font-weight: 700;
-    line-height: 1.4;
-    color: var(--primary-brown);
-    margin-bottom: 10px;
-}
-
-.intro-card-green {
-    color: #1B5E20;
-    /* Deep Ayurvedic Green highlight */
-    font-weight: 700;
-}
-
-.intro-card-divider {
-    height: 1px;
-    background-color: rgba(62, 39, 35, 0.12);
-    margin: 10px 0 12px;
-}
-
-.intro-card-desc {
-    font-size: 14px;
-    color: var(--text-dark);
-    line-height: 1.6;
-}
-
-.product-brand-name {
-    color: #792415;
-    font-weight: 700;
-}
-
-/* 3. Section Generic */
-.section {
-    padding: 20px 14px;
-}
-
-.section-title-wrap {
-    text-align: center;
-    margin-bottom: 22px;
-    padding: 0 4px;
-}
-
-.section-title-wrap h2 {
-    display: inline-block;
-    background-color: var(--primary-brown);
-    color: var(--gold);
-    font-size: 20px;
-    font-weight: 800;
-    line-height: 1.35;
-    padding: 12px 26px;
-    border-radius: 28px;
-    border: 1.5px solid var(--gold);
-    box-shadow: 0 4px 15px rgba(62, 39, 35, 0.16);
-    max-width: 96%;
-    margin: 0 auto;
-    letter-spacing: 0.3px;
-    text-align: center;
-    box-sizing: border-box;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.section-title-wrap h2:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(62, 39, 35, 0.22);
-}
-
-.gold-divider {
-    display: none;
-}
-
-/* Capsule Working Section */
-.capsule-working-section {
-    background-color: var(--bg-cream);
-}
-
-/* Product Spotlight Showcase (Matched to Reference Image) */
-.product-spotlight-wrapper {
-    position: relative;
-    width: 100%;
-    max-width: 420px;
-    margin: 8px auto 20px;
-    padding: 6px 10px 15px;
-    text-align: center;
-}
-
-.spotlight-brand-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    background-color: var(--primary-brown);
-    color: #FFFFFF;
-    font-size: 14.5px;
-    font-weight: 700;
-    padding: 8px 18px;
-    border-radius: 25px;
-    box-shadow: 0 4px 12px rgba(62, 39, 35, 0.2);
-    border: 1.5px solid var(--gold);
-    float: left;
-    margin-left: 6px;
-    margin-bottom: 8px;
-}
-
-.pill-leaf {
-    font-size: 16px;
-}
-
-.clear-fix {
-    clear: both;
-}
-
-/* Circular Pin Container */
-.spotlight-pin-container {
-    position: relative;
-    width: 300px;
-    margin: 10px auto 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.spotlight-circle-frame {
-    width: 290px;
-    height: 290px;
-    border-radius: 50%;
-    overflow: hidden;
-    position: relative;
-    border: 6px solid var(--primary-brown);
-    box-shadow: 0 0 0 2px var(--gold), 0 10px 28px rgba(62, 39, 35, 0.28);
-    background-color: #FFFFFF;
-    z-index: 2;
-}
-
-.spotlight-product-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 48%;
-    display: block;
-    transform: scale(1.2);
-    image-rendering: -webkit-optimize-contrast;
-}
-
-/* Downward Pointer */
-.spotlight-pointer {
-    width: 0;
-    height: 0;
-    border-left: 24px solid transparent;
-    border-right: 24px solid transparent;
-    border-top: 32px solid var(--primary-brown);
-    margin-top: -6px;
-    position: relative;
-    z-index: 1;
-    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.12));
-}
-
-/* 3D Pedestal Base / Shadow */
-.spotlight-pedestal-base {
-    width: 230px;
-    height: 20px;
-    border-radius: 50%;
-    margin: 6px auto 0;
-    background: radial-gradient(ellipse at center, rgba(62, 39, 35, 0.75) 0%, rgba(212, 160, 23, 0.5) 45%, rgba(62, 39, 35, 0.15) 70%, transparent 85%);
-    border-bottom: 2.5px solid var(--primary-brown);
-    box-shadow: 0 6px 14px rgba(62, 39, 35, 0.18);
-}
-
-.capsule-intro-card {
-    background: #FFFDF8;
-    border: 1px solid var(--border-gold);
-    border-left: 5px solid var(--gold);
-    border-radius: 10px;
-    padding: 13px 14px;
-    margin-bottom: 14px;
-}
-
-.capsule-main-text {
-    font-size: 14px;
-    color: var(--primary-brown);
-    line-height: 1.55;
-}
-
-.capsule-main-text strong {
-    color: #792415;
-    font-weight: 700;
-}
-
-.capsule-points-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.capsule-point-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    background: #FFFFFF;
-    border: 1px solid rgba(212, 160, 23, 0.3);
-    border-radius: 10px;
-    padding: 12px 14px;
-    box-shadow: var(--shadow-soft);
-}
-
-.point-leaf-icon {
-    font-size: 18px;
-    line-height: 1.4;
-    flex-shrink: 0;
-}
-
-.point-content p {
-    font-size: 13.5px;
-    color: var(--text-dark);
-    line-height: 1.5;
-}
-
-.point-content p strong {
-    color: var(--primary-brown);
-}
-
-/* 4. Symptoms Section (Infographic with Images 3.1, 3.2, 3.3, 3.4) */
-.symptoms-section {
-    background-color: var(--bg-cream);
-    padding: 24px 6px 38px;
-    border-top: 1px solid var(--border-gold);
-}
-
-.serpentine-list {
-    display: flex;
-    flex-direction: column;
-    gap: 32px;
-    margin-top: 24px;
-    position: relative;
-    padding-left: 2px;
-}
-
-.serpentine-item {
-    display: flex;
-    align-items: center;
-    position: relative;
-    opacity: 0;
-    transform: translateY(32px);
-    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: opacity, transform;
-}
-
-.serpentine-item.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Connecting track behind rows to create the continuous timeline */
-.serpentine-item:not(:last-child)::before {
-    content: "";
-    position: absolute;
-    left: 76px;
-    top: 50%;
-    width: 8px;
-    height: calc(100% + 32px);
-    background-color: var(--primary-brown);
-    z-index: 1;
-    border-radius: 4px;
-}
-
-/* Left Node Wrap */
-.symptom-node-wrap {
-    display: flex;
-    align-items: center;
-    position: relative;
-    flex-shrink: 0;
-    width: 164px;
-    z-index: 2;
-}
-
-/* Ultra Large & Zoomed Circular Node with User's Images (3.1, 3.2, 3.3, 3.4) */
-.symptom-img-circle {
-    width: 152px;
-    height: 152px;
-    border-radius: 50%;
-    overflow: hidden;
-    background-color: #FFFFFF;
-    border: 4.5px solid var(--primary-brown);
-    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.28);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    z-index: 3;
-    flex-shrink: 0;
-    transform: scale(0.92);
-    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-.serpentine-item.visible .symptom-img-circle {
-    transform: scale(1);
-}
-
-.symptom-img-circle img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transform: scale(1.18);
-    /* Zooms in so face and lump details are crystal clear */
-}
-
-/* Dotted horizontal connector */
-.dot-connector {
-    flex: 1;
-    height: 2px;
-    border-bottom: 3.5px dotted var(--primary-brown);
-    margin-left: 4px;
-    margin-right: 2px;
-}
-
-/* Right rectangular cards */
-.symptom-card {
-    flex: 1;
-    background: #FFFFFF;
-    border: 2px solid rgba(212, 160, 23, 0.45);
-    border-radius: 16px;
-    padding: 18px 16px;
-    box-shadow: 2px 6px 18px rgba(62, 39, 35, 0.12);
-    min-height: 125px;
-    display: flex;
-    align-items: center;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.symptom-card p {
-    font-size: 18px;
-    font-weight: 800;
-    color: var(--primary-brown);
-    line-height: 1.4;
-    margin: 0;
-}
-
-/* 5. Audience Section (Alternating Capsule & Circle Layout matching user reference) */
-.audience-section {
-    background-color: var(--bg-cream);
-    padding: 24px 12px 42px;
-    border-top: 1px solid var(--border-gold);
-}
-
-.capsule-grid-flow {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    margin-top: 24px;
-    width: 100%;
-    max-width: 420px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.capsule-flow-row {
-    display: flex;
-    align-items: center;
-    width: 100%;
-    position: relative;
-    min-height: 136px;
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: opacity, transform;
-}
-
-.capsule-flow-row.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Circle Box & Frame */
-.capsule-circle-box {
-    width: 136px;
-    height: 136px;
-    min-width: 136px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    position: relative;
-    z-index: 3;
-}
-
-.circle-inner {
-    width: 136px;
-    height: 136px;
-    border-radius: 50%;
-    border: 3px solid var(--primary-brown);
-    overflow: hidden;
-    background-color: #FFFFFF;
-    box-shadow: 0 4px 15px rgba(62, 39, 35, 0.15);
-}
-
-.circle-inner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.circle-inner img.img-4-1 {
-    transform: scale(1.1);
-}
-
-/* Text Box */
-.capsule-text-box {
-    flex: 1;
-    min-height: 136px;
-    background-color: #FFFFFF;
-    display: flex;
-    align-items: center;
-    padding: 16px 20px;
-    box-sizing: border-box;
-    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.08);
-    position: relative;
-    z-index: 1;
-}
-
-.capsule-text-box p {
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.45;
-    color: var(--primary-brown);
-    margin: 0;
-}
-
-/* Row 1 & 3: Text Left, Circle Right */
-.row-text-circle {
-    justify-content: flex-end;
-}
-
-.row-text-circle .capsule-text-box {
-    border-top: 3px solid var(--primary-brown);
-    border-bottom: 3px solid var(--primary-brown);
-    border-left: 3px solid var(--primary-brown);
-    border-right: none;
-    border-top-left-radius: 42px;
-    border-bottom-left-radius: 42px;
-    margin-right: -24px;
-    /* Extends inside circle perimeter seamlessly */
-    padding-right: 32px;
-    text-align: left;
-}
-
-/* Row 2 & 4: Circle Left, Text Right */
-.row-circle-text {
-    justify-content: flex-start;
-}
-
-.row-circle-text .capsule-text-box {
-    border-top: 3px solid var(--primary-brown);
-    border-bottom: 3px solid var(--primary-brown);
-    border-right: 3px solid var(--primary-brown);
-    border-left: none;
-    border-top-right-radius: 42px;
-    border-bottom-right-radius: 42px;
-    margin-left: -24px;
-    /* Extends inside circle perimeter seamlessly */
-    padding-left: 32px;
-    text-align: left;
-}
-
-/* Responsive adjustments for narrow screens */
-@media (max-width: 380px) {
-
-    .capsule-circle-box,
-    .circle-inner {
-        width: 120px;
-        height: 120px;
-        min-width: 120px;
-    }
-
-    .capsule-text-box {
-        min-height: 120px;
-        padding: 12px 14px;
-    }
-
-    .capsule-text-box p {
-        font-size: 14.5px;
-    }
-
-    .row-text-circle .capsule-text-box {
-        margin-right: -20px;
-        padding-right: 26px;
-    }
-
-    .row-circle-text .capsule-text-box {
-        margin-left: -20px;
-        padding-left: 26px;
-    }
-}
-
-/* 6. Treatment Effect: 3 Stages Section */
-.treatment-stages-section {
-    background-color: var(--bg-cream);
-    padding: 28px 12px 44px;
-    border-top: 1px solid var(--border-gold);
-}
-
-.stages-subtitle-badge {
-    margin-top: 10px;
-    display: inline-block;
-}
-
-.stages-subtitle-badge span {
-    display: inline-block;
-    background: linear-gradient(135deg, #3E2723, #4E342E);
-    color: var(--gold);
-    font-size: 16.5px;
-    font-weight: 800;
-    padding: 8px 22px;
-    border-radius: 22px;
-    border: 1.5px solid var(--gold);
-    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
-    letter-spacing: 0.3px;
-}
-
-.stages-timeline {
-    display: flex;
-    flex-direction: column;
-    margin-top: 24px;
-    width: 100%;
-    max-width: 426px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.stage-card {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    background: #FFFFFF;
-    border: 3px solid var(--primary-brown);
-    border-radius: 22px;
-    padding: 16px 15px;
-    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.14);
-    position: relative;
-    min-height: 165px;
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: opacity, transform;
-}
-
-.stage-card.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.stage-img-wrap {
-    width: 146px;
-    height: 146px;
-    min-width: 146px;
-    border-radius: 18px;
-    overflow: hidden;
-    border: 3px solid var(--gold);
-    position: relative;
-    background: #FFFFFF;
-    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.15);
-    flex-shrink: 0;
-}
-
-.stage-img-wrap img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transform: scale(1.12);
-    /* Zooms in so arm and lump are front and center */
-}
-
-.stage-number-badge {
-    position: absolute;
-    bottom: 6px;
-    left: 6px;
-    background: rgba(62, 39, 35, 0.95);
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 800;
-    padding: 3px 10px;
-    border-radius: 10px;
-    border: 1.5px solid var(--gold);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
-}
-
-.stage-info {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.stage-title {
-    font-size: 19px;
-    font-weight: 800;
-    color: var(--primary-brown);
-    margin: 0 0 8px 0;
-    line-height: 1.35;
-}
-
-.stage-desc {
-    font-size: 16.5px;
-    font-weight: 600;
-    color: #4A2E2B;
-    margin: 0;
-    line-height: 1.45;
-}
-
-/* Step Connector Line & Arrow */
-.stage-connector {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    height: 36px;
-    position: relative;
-}
-
-.stage-connector .connector-line {
-    width: 3.5px;
-    height: 100%;
-    background-color: var(--primary-brown);
-}
-
-.stage-connector .connector-arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: var(--gold);
-    color: #3E2723;
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    font-size: 14px;
-    font-weight: 900;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 2.5px solid var(--primary-brown);
-    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.25);
-}
-
-@media (max-width: 380px) {
-    .stage-card {
-        padding: 12px;
-        gap: 12px;
-        min-height: 145px;
-    }
-
-    .stage-img-wrap {
-        width: 120px;
-        height: 120px;
-        min-width: 120px;
-    }
-
-    .stage-title {
-        font-size: 16.5px;
-    }
-
-    .stage-desc {
-        font-size: 14.5px;
-    }
-}
-
-/* Herbs Button (Smooth Scrolls to Herbs Section) */
-.herbs-toggle-wrapper {
-    margin: 22px auto 8px;
-    display: flex;
-    justify-content: center;
-    width: 100%;
-}
-
-.herbs-toggle-btn {
-    background: linear-gradient(135deg, #3E2723, #4E342E);
-    border: 2.5px solid var(--gold);
-    color: var(--gold);
-    font-size: 16px;
-    font-weight: 800;
-    font-family: inherit;
-    padding: 12px 24px;
-    border-radius: 30px;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    box-shadow: 0 4px 18px rgba(62, 39, 35, 0.22);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
-}
-
-.herbs-toggle-btn:hover,
-.herbs-toggle-btn:active {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 22px rgba(62, 39, 35, 0.3);
-    background: linear-gradient(135deg, #4E342E, #5D4037);
-    color: var(--gold);
-}
-
-.herbs-toggle-btn .btn-leaf {
-    font-size: 18px;
-}
-
-.herbs-toggle-btn .btn-arrow {
-    font-size: 14px;
-    font-weight: 900;
-    display: inline-block;
-}
-
-/* 7. Ayurvedic Herbs Section */
-.herbs-section {
-    background-color: var(--bg-cream);
-    padding: 28px 12px 48px;
-    border-top: 1px solid var(--border-gold);
-}
-
-.herbs-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-    margin-top: 24px;
-    width: 100%;
-    max-width: 426px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.herb-card {
-    background: #FFFFFF;
-    border: 2.5px solid var(--primary-brown);
-    border-radius: 22px;
-    padding: 18px 12px 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    box-shadow: 0 6px 20px rgba(62, 39, 35, 0.12);
-    position: relative;
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
-    will-change: opacity, transform;
-}
-
-.herb-card.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.herb-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.18);
-}
-
-.herb-img-circle {
-    width: 125px;
-    height: 125px;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 3px solid var(--gold);
-    box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
-    background-color: #FFFFFF;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-.herb-img-circle img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transform: scale(1.08);
-}
-
-.herb-name {
-    font-size: 18px;
-    font-weight: 800;
-    color: var(--primary-brown);
-    margin: 12px 0 0 0;
-    line-height: 1.3;
-}
-
-@media (max-width: 380px) {
-    .herbs-grid {
-        gap: 10px;
-    }
-
-    .herb-card {
-        padding: 14px 8px 12px;
-    }
-
-    .herb-img-circle {
-        width: 105px;
-        height: 105px;
-    }
-
-    .herb-name {
-        font-size: 16px;
-    }
-
-    .herbs-toggle-btn {
-        font-size: 14.5px;
-        padding: 10px 18px;
-    }
-}
-
-/* 8. Trust & Transparency Section */
-.trust-section {
-    background-color: var(--bg-cream);
-    padding: 30px 14px 48px;
-    border-top: 1px solid var(--border-gold);
-}
-
-.trust-heading {
-    /* Inherits .section-title-wrap h2 3D pill badge styling */
-    color: var(--gold);
-}
-
-.trust-card {
-    background: #FFFFFF;
-    border: 2.5px solid var(--primary-brown);
-    border-radius: 22px;
-    padding: 22px 16px 18px;
-    box-shadow: 0 6px 24px rgba(62, 39, 35, 0.12);
-    max-width: 426px;
-    margin: 22px auto 0;
-}
-
-.trust-points-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.trust-point-item {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    background: #FFFDF7;
-    border-left: 4.5px solid var(--gold);
-    border-top: 1px solid rgba(62, 39, 35, 0.1);
-    border-right: 1px solid rgba(62, 39, 35, 0.1);
-    border-bottom: 1px solid rgba(62, 39, 35, 0.1);
-    border-radius: 14px;
-    padding: 13px 15px;
-    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.05);
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: opacity, transform;
-}
-
-.trust-point-item.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.trust-bullet-icon {
-    font-size: 17px;
-    line-height: 1;
-    flex-shrink: 0;
-}
-
-.trust-text p {
-    font-size: 16.5px;
-    font-weight: 700;
-    color: var(--primary-brown);
-    margin: 0;
-    line-height: 1.4;
-}
-
-/* Trust Footer Note */
-.trust-footer-note {
-    background: linear-gradient(135deg, #3E2723, #4E342E);
-    border: 2px solid var(--gold);
-    border-radius: 16px;
-    padding: 15px 16px;
-    margin-top: 20px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.2);
-}
-
-.trust-shield-icon {
-    font-size: 26px;
-    flex-shrink: 0;
-}
-
-.trust-footer-note p {
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.45;
-    color: #FFF8E7;
-    margin: 0;
-}
-
-/* Trust Badges Row */
-.trust-badges-row {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    margin-top: 28px;
-    width: 100%;
-    max-width: 426px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.trust-badge-item {
-    flex: 1;
-    max-width: 95px;
-    height: 92px;
-    border-radius: 18px;
-    background: #FFFFFF;
-    border: 2.5px solid var(--gold);
-    padding: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.trust-badge-item:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(62, 39, 35, 0.18);
-}
-
-.trust-badge-item img {
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    display: block;
-    transform: scale(1.15);
-    /* Zooms the logo inside so text/emblem is crisp and big */
-}
-
-@media (max-width: 380px) {
-    .trust-card {
-        padding: 16px 12px;
-    }
-
-    .trust-point-item {
-        padding: 11px 12px;
-    }
-
-    .trust-text p {
-        font-size: 15px;
-    }
-
-    .trust-badges-row {
-        gap: 8px;
-    }
-
-    .trust-badge-item {
-        height: 76px;
-        padding: 6px;
-        border-radius: 14px;
-    }
-}
-
-/* ========================================================
+        :root {
+            --primary-brown: #3E2723;
+            --primary-brown-light: #5D4037;
+            --primary-brown-dark: #271612;
+            --gold: #D4A017;
+            --gold-light: #F3CA65;
+            --gold-dark: #B38600;
+            --bg-cream: #FFF8E7;
+            --card-cream: #FFFDF7;
+            --border-gold: rgba(212, 160, 23, 0.35);
+            --text-dark: #3E2723;
+            --text-muted: #5D4037;
+            --white: #FFFFFF;
+            --shadow-soft: 0 4px 15px rgba(62, 39, 35, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: #EDE4D1;
+            /* Outer frame on desktop */
+        }
+
+        body {
+            font-family: 'Hind', 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background-color: #EDE4D1;
+            line-height: 1.5;
+            font-size: 15px;
+        }
+
+        /* Mobile-first Container (Max 450px) */
+        .page-container {
+            max-width: 450px;
+            margin: 0 auto;
+            background-color: var(--bg-cream);
+            min-height: 100vh;
+            box-shadow: 0 0 25px rgba(62, 39, 35, 0.15);
+            position: relative;
+            padding-bottom: 30px;
+            overflow-x: hidden;
+        }
+
+        /* 1. Banner Image */
+        .hero-image-wrapper {
+            width: 100%;
+            position: relative;
+            background-color: var(--bg-cream);
+            overflow: hidden;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .hero-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* 2. Banner Under Card (Matched to Reference Image) */
+        .banner-intro-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(62, 39, 35, 0.15);
+            border-left: 6px solid #4A1515;
+            /* Deep reddish brown accent like reference */
+            border-radius: 12px;
+            margin: 16px 14px 14px;
+            padding: 16px 15px;
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.08);
+            position: relative;
+            text-align: left;
+        }
+
+        .intro-card-title {
+            font-size: 17.5px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--primary-brown);
+            margin-bottom: 10px;
+        }
+
+        .intro-card-green {
+            color: #1B5E20;
+            /* Deep Ayurvedic Green highlight */
+            font-weight: 700;
+        }
+
+        .intro-card-divider {
+            height: 1px;
+            background-color: rgba(62, 39, 35, 0.12);
+            margin: 10px 0 12px;
+        }
+
+        .intro-card-desc {
+            font-size: 14px;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .product-brand-name {
+            color: #792415;
+            font-weight: 700;
+        }
+
+        /* 3. Section Generic */
+        .section {
+            padding: 20px 14px;
+        }
+
+        .section-title-wrap {
+            text-align: center;
+            margin-bottom: 22px;
+            padding: 0 4px;
+        }
+
+        .section-title-wrap h2 {
+            display: inline-block;
+            background-color: var(--primary-brown);
+            color: var(--gold);
+            font-size: 20px;
+            font-weight: 800;
+            line-height: 1.35;
+            padding: 12px 26px;
+            border-radius: 28px;
+            border: 1.5px solid var(--gold);
+            box-shadow: 0 4px 15px rgba(62, 39, 35, 0.16);
+            max-width: 96%;
+            margin: 0 auto;
+            letter-spacing: 0.3px;
+            text-align: center;
+            box-sizing: border-box;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section-title-wrap h2:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(62, 39, 35, 0.22);
+        }
+
+        .gold-divider {
+            display: none;
+        }
+
+        /* Capsule Working Section */
+        .capsule-working-section {
+            background-color: var(--bg-cream);
+        }
+
+        /* Product Spotlight Showcase (Matched to Reference Image) */
+        .product-spotlight-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 420px;
+            margin: 8px auto 20px;
+            padding: 6px 10px 15px;
+            text-align: center;
+        }
+
+        .spotlight-brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background-color: var(--primary-brown);
+            color: #FFFFFF;
+            font-size: 14.5px;
+            font-weight: 700;
+            padding: 8px 18px;
+            border-radius: 25px;
+            box-shadow: 0 4px 12px rgba(62, 39, 35, 0.2);
+            border: 1.5px solid var(--gold);
+            float: left;
+            margin-left: 6px;
+            margin-bottom: 8px;
+        }
+
+        .pill-leaf {
+            font-size: 16px;
+        }
+
+        .clear-fix {
+            clear: both;
+        }
+
+        /* Circular Pin Container */
+        .spotlight-pin-container {
+            position: relative;
+            width: 300px;
+            margin: 10px auto 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .spotlight-circle-frame {
+            width: 290px;
+            height: 290px;
+            border-radius: 50%;
+            overflow: hidden;
+            position: relative;
+            border: 6px solid var(--primary-brown);
+            box-shadow: 0 0 0 2px var(--gold), 0 10px 28px rgba(62, 39, 35, 0.28);
+            background-color: #FFFFFF;
+            z-index: 2;
+        }
+
+        .spotlight-product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 48%;
+            display: block;
+            transform: scale(1.2);
+            image-rendering: -webkit-optimize-contrast;
+        }
+
+        /* Downward Pointer */
+        .spotlight-pointer {
+            width: 0;
+            height: 0;
+            border-left: 24px solid transparent;
+            border-right: 24px solid transparent;
+            border-top: 32px solid var(--primary-brown);
+            margin-top: -6px;
+            position: relative;
+            z-index: 1;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.12));
+        }
+
+        /* 3D Pedestal Base / Shadow */
+        .spotlight-pedestal-base {
+            width: 230px;
+            height: 20px;
+            border-radius: 50%;
+            margin: 6px auto 0;
+            background: radial-gradient(ellipse at center, rgba(62, 39, 35, 0.75) 0%, rgba(212, 160, 23, 0.5) 45%, rgba(62, 39, 35, 0.15) 70%, transparent 85%);
+            border-bottom: 2.5px solid var(--primary-brown);
+            box-shadow: 0 6px 14px rgba(62, 39, 35, 0.18);
+        }
+
+        .capsule-intro-card {
+            background: #FFFDF8;
+            border: 1px solid var(--border-gold);
+            border-left: 5px solid var(--gold);
+            border-radius: 10px;
+            padding: 13px 14px;
+            margin-bottom: 14px;
+        }
+
+        .capsule-main-text {
+            font-size: 14px;
+            color: var(--primary-brown);
+            line-height: 1.55;
+        }
+
+        .capsule-main-text strong {
+            color: #792415;
+            font-weight: 700;
+        }
+
+        .capsule-points-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .capsule-point-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            background: #FFFFFF;
+            border: 1px solid rgba(212, 160, 23, 0.3);
+            border-radius: 10px;
+            padding: 12px 14px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .point-leaf-icon {
+            font-size: 18px;
+            line-height: 1.4;
+            flex-shrink: 0;
+        }
+
+        .point-content p {
+            font-size: 13.5px;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .point-content p strong {
+            color: var(--primary-brown);
+        }
+
+        /* 4. Symptoms Section (Infographic with Images 3.1, 3.2, 3.3, 3.4) */
+        .symptoms-section {
+            background-color: var(--bg-cream);
+            padding: 24px 6px 38px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .serpentine-list {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            margin-top: 24px;
+            position: relative;
+            padding-left: 2px;
+        }
+
+        .serpentine-item {
+            display: flex;
+            align-items: center;
+            position: relative;
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+
+        .serpentine-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Connecting track behind rows to create the continuous timeline */
+        .serpentine-item:not(:last-child)::before {
+            content: "";
+            position: absolute;
+            left: 76px;
+            top: 50%;
+            width: 8px;
+            height: calc(100% + 32px);
+            background-color: var(--primary-brown);
+            z-index: 1;
+            border-radius: 4px;
+        }
+
+        /* Left Node Wrap */
+        .symptom-node-wrap {
+            display: flex;
+            align-items: center;
+            position: relative;
+            flex-shrink: 0;
+            width: 164px;
+            z-index: 2;
+        }
+
+        /* Ultra Large & Zoomed Circular Node with User's Images (3.1, 3.2, 3.3, 3.4) */
+        .symptom-img-circle {
+            width: 152px;
+            height: 152px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #FFFFFF;
+            border: 4.5px solid var(--primary-brown);
+            box-shadow: 0 6px 22px rgba(62, 39, 35, 0.28);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 3;
+            flex-shrink: 0;
+            transform: scale(0.92);
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .serpentine-item.visible .symptom-img-circle {
+            transform: scale(1);
+        }
+
+        .symptom-img-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transform: scale(1.18);
+            /* Zooms in so face and lump details are crystal clear */
+        }
+
+        /* Dotted horizontal connector */
+        .dot-connector {
+            flex: 1;
+            height: 2px;
+            border-bottom: 3.5px dotted var(--primary-brown);
+            margin-left: 4px;
+            margin-right: 2px;
+        }
+
+        /* Right rectangular cards */
+        .symptom-card {
+            flex: 1;
+            background: #FFFFFF;
+            border: 2px solid rgba(212, 160, 23, 0.45);
+            border-radius: 16px;
+            padding: 18px 16px;
+            box-shadow: 2px 6px 18px rgba(62, 39, 35, 0.12);
+            min-height: 125px;
+            display: flex;
+            align-items: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .symptom-card p {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary-brown);
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        /* 5. Audience Section (Alternating Capsule & Circle Layout matching user reference) */
+        .audience-section {
+            background-color: var(--bg-cream);
+            padding: 24px 12px 42px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .capsule-grid-flow {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 24px;
+            width: 100%;
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .capsule-flow-row {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            position: relative;
+            min-height: 136px;
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+
+        .capsule-flow-row.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Circle Box & Frame */
+        .capsule-circle-box {
+            width: 136px;
+            height: 136px;
+            min-width: 136px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 3;
+        }
+
+        .circle-inner {
+            width: 136px;
+            height: 136px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-brown);
+            overflow: hidden;
+            background-color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(62, 39, 35, 0.15);
+        }
+
+        .circle-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .circle-inner img.img-4-1 {
+            transform: scale(1.1);
+        }
+
+        /* Text Box */
+        .capsule-text-box {
+            flex: 1;
+            min-height: 136px;
+            background-color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            padding: 16px 20px;
+            box-sizing: border-box;
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.08);
+            position: relative;
+            z-index: 1;
+        }
+
+        .capsule-text-box p {
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.45;
+            color: var(--primary-brown);
+            margin: 0;
+        }
+
+        /* Row 1 & 3: Text Left, Circle Right */
+        .row-text-circle {
+            justify-content: flex-end;
+        }
+
+        .row-text-circle .capsule-text-box {
+            border-top: 3px solid var(--primary-brown);
+            border-bottom: 3px solid var(--primary-brown);
+            border-left: 3px solid var(--primary-brown);
+            border-right: none;
+            border-top-left-radius: 42px;
+            border-bottom-left-radius: 42px;
+            margin-right: -24px;
+            /* Extends inside circle perimeter seamlessly */
+            padding-right: 32px;
+            text-align: left;
+        }
+
+        /* Row 2 & 4: Circle Left, Text Right */
+        .row-circle-text {
+            justify-content: flex-start;
+        }
+
+        .row-circle-text .capsule-text-box {
+            border-top: 3px solid var(--primary-brown);
+            border-bottom: 3px solid var(--primary-brown);
+            border-right: 3px solid var(--primary-brown);
+            border-left: none;
+            border-top-right-radius: 42px;
+            border-bottom-right-radius: 42px;
+            margin-left: -24px;
+            /* Extends inside circle perimeter seamlessly */
+            padding-left: 32px;
+            text-align: left;
+        }
+
+        /* Responsive adjustments for narrow screens */
+        @media (max-width: 380px) {
+
+            .capsule-circle-box,
+            .circle-inner {
+                width: 120px;
+                height: 120px;
+                min-width: 120px;
+            }
+
+            .capsule-text-box {
+                min-height: 120px;
+                padding: 12px 14px;
+            }
+
+            .capsule-text-box p {
+                font-size: 14.5px;
+            }
+
+            .row-text-circle .capsule-text-box {
+                margin-right: -20px;
+                padding-right: 26px;
+            }
+
+            .row-circle-text .capsule-text-box {
+                margin-left: -20px;
+                padding-left: 26px;
+            }
+        }
+
+        /* 6. Treatment Effect: 3 Stages Section */
+        .treatment-stages-section {
+            background-color: var(--bg-cream);
+            padding: 28px 12px 44px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .stages-subtitle-badge {
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .stages-subtitle-badge span {
+            display: inline-block;
+            background: linear-gradient(135deg, #3E2723, #4E342E);
+            color: var(--gold);
+            font-size: 16.5px;
+            font-weight: 800;
+            padding: 8px 22px;
+            border-radius: 22px;
+            border: 1.5px solid var(--gold);
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
+            letter-spacing: 0.3px;
+        }
+
+        .stages-timeline {
+            display: flex;
+            flex-direction: column;
+            margin-top: 24px;
+            width: 100%;
+            max-width: 426px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stage-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #FFFFFF;
+            border: 3px solid var(--primary-brown);
+            border-radius: 22px;
+            padding: 16px 15px;
+            box-shadow: 0 6px 22px rgba(62, 39, 35, 0.14);
+            position: relative;
+            min-height: 165px;
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+
+        .stage-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stage-img-wrap {
+            width: 146px;
+            height: 146px;
+            min-width: 146px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 3px solid var(--gold);
+            position: relative;
+            background: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.15);
+            flex-shrink: 0;
+        }
+
+        .stage-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transform: scale(1.12);
+            /* Zooms in so arm and lump are front and center */
+        }
+
+        .stage-number-badge {
+            position: absolute;
+            bottom: 6px;
+            left: 6px;
+            background: rgba(62, 39, 35, 0.95);
+            color: var(--gold);
+            font-size: 13px;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 10px;
+            border: 1.5px solid var(--gold);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+        }
+
+        .stage-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .stage-title {
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--primary-brown);
+            margin: 0 0 8px 0;
+            line-height: 1.35;
+        }
+
+        .stage-desc {
+            font-size: 16.5px;
+            font-weight: 600;
+            color: #4A2E2B;
+            margin: 0;
+            line-height: 1.45;
+        }
+
+        /* Step Connector Line & Arrow */
+        .stage-connector {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 36px;
+            position: relative;
+        }
+
+        .stage-connector .connector-line {
+            width: 3.5px;
+            height: 100%;
+            background-color: var(--primary-brown);
+        }
+
+        .stage-connector .connector-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--gold);
+            color: #3E2723;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            font-size: 14px;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2.5px solid var(--primary-brown);
+            box-shadow: 0 2px 8px rgba(62, 39, 35, 0.25);
+        }
+
+        @media (max-width: 380px) {
+            .stage-card {
+                padding: 12px;
+                gap: 12px;
+                min-height: 145px;
+            }
+
+            .stage-img-wrap {
+                width: 120px;
+                height: 120px;
+                min-width: 120px;
+            }
+
+            .stage-title {
+                font-size: 16.5px;
+            }
+
+            .stage-desc {
+                font-size: 14.5px;
+            }
+        }
+
+        /* Herbs Button (Smooth Scrolls to Herbs Section) */
+        .herbs-toggle-wrapper {
+            margin: 22px auto 8px;
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .herbs-toggle-btn {
+            background: linear-gradient(135deg, #3E2723, #4E342E);
+            border: 2.5px solid var(--gold);
+            color: var(--gold);
+            font-size: 16px;
+            font-weight: 800;
+            font-family: inherit;
+            padding: 12px 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 18px rgba(62, 39, 35, 0.22);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+        }
+
+        .herbs-toggle-btn:hover,
+        .herbs-toggle-btn:active {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 22px rgba(62, 39, 35, 0.3);
+            background: linear-gradient(135deg, #4E342E, #5D4037);
+            color: var(--gold);
+        }
+
+        .herbs-toggle-btn .btn-leaf {
+            font-size: 18px;
+        }
+
+        .herbs-toggle-btn .btn-arrow {
+            font-size: 14px;
+            font-weight: 900;
+            display: inline-block;
+        }
+
+        /* 7. Ayurvedic Herbs Section */
+        .herbs-section {
+            background-color: var(--bg-cream);
+            padding: 28px 12px 48px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .herbs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 24px;
+            width: 100%;
+            max-width: 426px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .herb-card {
+            background: #FFFFFF;
+            border: 2.5px solid var(--primary-brown);
+            border-radius: 22px;
+            padding: 18px 12px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(62, 39, 35, 0.12);
+            position: relative;
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+            will-change: opacity, transform;
+        }
+
+        .herb-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .herb-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(62, 39, 35, 0.18);
+        }
+
+        .herb-img-circle {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid var(--gold);
+            box-shadow: 0 4px 14px rgba(62, 39, 35, 0.18);
+            background-color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .herb-img-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transform: scale(1.08);
+        }
+
+        .herb-name {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary-brown);
+            margin: 12px 0 0 0;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 380px) {
+            .herbs-grid {
+                gap: 10px;
+            }
+
+            .herb-card {
+                padding: 14px 8px 12px;
+            }
+
+            .herb-img-circle {
+                width: 105px;
+                height: 105px;
+            }
+
+            .herb-name {
+                font-size: 16px;
+            }
+
+            .herbs-toggle-btn {
+                font-size: 14.5px;
+                padding: 10px 18px;
+            }
+        }
+
+        /* 8. Trust & Transparency Section */
+        .trust-section {
+            background-color: var(--bg-cream);
+            padding: 30px 14px 48px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .trust-heading {
+            /* Inherits .section-title-wrap h2 3D pill badge styling */
+            color: var(--gold);
+        }
+
+        .trust-card {
+            background: #FFFFFF;
+            border: 2.5px solid var(--primary-brown);
+            border-radius: 22px;
+            padding: 22px 16px 18px;
+            box-shadow: 0 6px 24px rgba(62, 39, 35, 0.12);
+            max-width: 426px;
+            margin: 22px auto 0;
+        }
+
+        .trust-points-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .trust-point-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #FFFDF7;
+            border-left: 4.5px solid var(--gold);
+            border-top: 1px solid rgba(62, 39, 35, 0.1);
+            border-right: 1px solid rgba(62, 39, 35, 0.1);
+            border-bottom: 1px solid rgba(62, 39, 35, 0.1);
+            border-radius: 14px;
+            padding: 13px 15px;
+            box-shadow: 0 2px 8px rgba(62, 39, 35, 0.05);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+
+        .trust-point-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .trust-bullet-icon {
+            font-size: 17px;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .trust-text p {
+            font-size: 16.5px;
+            font-weight: 700;
+            color: var(--primary-brown);
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        /* Trust Footer Note */
+        .trust-footer-note {
+            background: linear-gradient(135deg, #3E2723, #4E342E);
+            border: 2px solid var(--gold);
+            border-radius: 16px;
+            padding: 15px 16px;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.2);
+        }
+
+        .trust-shield-icon {
+            font-size: 26px;
+            flex-shrink: 0;
+        }
+
+        .trust-footer-note p {
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 1.45;
+            color: #FFF8E7;
+            margin: 0;
+        }
+
+        /* Trust Badges Row */
+        .trust-badges-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-top: 28px;
+            width: 100%;
+            max-width: 426px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .trust-badge-item {
+            flex: 1;
+            max-width: 95px;
+            height: 92px;
+            border-radius: 18px;
+            background: #FFFFFF;
+            border: 2.5px solid var(--gold);
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .trust-badge-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(62, 39, 35, 0.18);
+        }
+
+        .trust-badge-item img {
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            display: block;
+            transform: scale(1.15);
+            /* Zooms the logo inside so text/emblem is crisp and big */
+        }
+
+        @media (max-width: 380px) {
+            .trust-card {
+                padding: 16px 12px;
+            }
+
+            .trust-point-item {
+                padding: 11px 12px;
+            }
+
+            .trust-text p {
+                font-size: 15px;
+            }
+
+            .trust-badges-row {
+                gap: 8px;
+            }
+
+            .trust-badge-item {
+                height: 76px;
+                padding: 6px;
+                border-radius: 14px;
+            }
+        }
+
+        /* ========================================================
    9. Customer Reviews Section (Matched to Reference UI)
    ======================================================== */
-.reviews-section {
-    padding-top: 25px;
-    padding-bottom: 35px;
-}
+        .reviews-section {
+            padding-top: 25px;
+            padding-bottom: 35px;
+        }
 
-.reviews-list {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    margin-top: 22px;
-    width: 100%;
-    padding: 0 4px;
-}
+        .reviews-list {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-top: 22px;
+            width: 100%;
+            padding: 0 4px;
+        }
 
-.review-card {
-    background: #FFFFFF;
-    border: 1.5px solid var(--border-gold);
-    border-left: 6px solid var(--gold);
-    /* Brand Theme Gold Accent Bar */
-    border-radius: 18px;
-    padding: 18px 16px;
-    box-shadow: 0 4px 18px rgba(62, 39, 35, 0.08);
-    position: relative;
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
-}
+        .review-card {
+            background: #FFFFFF;
+            border: 1.5px solid var(--border-gold);
+            border-left: 6px solid var(--gold);
+            /* Brand Theme Gold Accent Bar */
+            border-radius: 18px;
+            padding: 18px 16px;
+            box-shadow: 0 4px 18px rgba(62, 39, 35, 0.08);
+            position: relative;
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+        }
 
-.review-card.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
+        .review-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
 
-.review-card:hover {
-    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.14);
-}
+        .review-card:hover {
+            box-shadow: 0 8px 24px rgba(62, 39, 35, 0.14);
+        }
 
-.review-card-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-}
+        .review-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
 
-.reviewer-profile {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
+        .reviewer-profile {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-.reviewer-avatar {
-    width: 58px;
-    height: 58px;
-    border-radius: 50%;
-    border: 2.5px solid var(--gold);
-    overflow: hidden;
-    flex-shrink: 0;
-    box-shadow: 0 2px 8px rgba(62, 39, 35, 0.15);
-    background: #F5F5F5;
-}
+        .reviewer-avatar {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            border: 2.5px solid var(--gold);
+            overflow: hidden;
+            flex-shrink: 0;
+            box-shadow: 0 2px 8px rgba(62, 39, 35, 0.15);
+            background: #F5F5F5;
+        }
 
-.reviewer-avatar img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    display: block;
-}
+        .reviewer-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
 
-.reviewer-info {
-    display: flex;
-    flex-direction: column;
-}
+        .reviewer-info {
+            display: flex;
+            flex-direction: column;
+        }
 
-.reviewer-name {
-    font-size: 18px;
-    font-weight: 800;
-    color: var(--primary-brown);
-    line-height: 1.25;
-    margin: 0;
-}
+        .reviewer-name {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary-brown);
+            line-height: 1.25;
+            margin: 0;
+        }
 
-.reviewer-location {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--text-muted);
-    margin-top: 3px;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-}
+        .reviewer-location {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-top: 3px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
 
-.reviewer-location .pin-icon {
-    font-size: 13px;
-}
+        .reviewer-location .pin-icon {
+            font-size: 13px;
+        }
 
-.verified-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    font-size: 12px;
-    font-weight: 700;
-    color: #8D6708;
-    background: rgba(212, 160, 23, 0.14);
-    padding: 4px 10px;
-    border-radius: 16px;
-    border: 1px solid rgba(212, 160, 23, 0.35);
-    white-space: nowrap;
-    flex-shrink: 0;
-}
+        .verified-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #8D6708;
+            background: rgba(212, 160, 23, 0.14);
+            padding: 4px 10px;
+            border-radius: 16px;
+            border: 1px solid rgba(212, 160, 23, 0.35);
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
 
-.review-stars-row {
-    display: flex;
-    align-items: center;
-    gap: 3px;
-    margin: 10px 0 8px;
-}
+        .review-stars-row {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            margin: 10px 0 8px;
+        }
 
-.review-star-gold {
-    color: var(--gold);
-    font-size: 18px;
-    line-height: 1;
-}
+        .review-star-gold {
+            color: var(--gold);
+            font-size: 18px;
+            line-height: 1;
+        }
 
-.review-quote-text {
-    font-size: 15px;
-    line-height: 1.6;
-    color: var(--text-dark);
-    margin: 0;
-    font-style: normal;
-}
+        .review-quote-text {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            font-style: normal;
+        }
 
-.review-quote-text strong {
-    font-weight: 800;
-    color: var(--primary-brown);
-}
+        .review-quote-text strong {
+            font-weight: 800;
+            color: var(--primary-brown);
+        }
 
-@media (max-width: 380px) {
-    .section-title-wrap h2 {
-        font-size: 17.5px;
-        padding: 10px 18px;
-        border-radius: 24px;
-        box-shadow: 0 3px 10px rgba(62, 39, 35, 0.14);
-    }
+        @media (max-width: 380px) {
+            .section-title-wrap h2 {
+                font-size: 17.5px;
+                padding: 10px 18px;
+                border-radius: 24px;
+                box-shadow: 0 3px 10px rgba(62, 39, 35, 0.14);
+            }
 
-    .review-card {
-        padding: 14px 12px;
-    }
+            .review-card {
+                padding: 14px 12px;
+            }
 
-    .reviewer-avatar {
-        width: 50px;
-        height: 50px;
-    }
+            .reviewer-avatar {
+                width: 50px;
+                height: 50px;
+            }
 
-    .reviewer-name {
-        font-size: 16.5px;
-    }
+            .reviewer-name {
+                font-size: 16.5px;
+            }
 
-    .verified-badge {
-        font-size: 11px;
-        padding: 3px 8px;
-    }
+            .verified-badge {
+                font-size: 11px;
+                padding: 3px 8px;
+            }
 
-    .review-quote-text {
-        font-size: 14px;
-    }
+            .review-quote-text {
+                font-size: 14px;
+            }
 
-    .reviews-list {
-        gap: 15px;
-    }
-}
+            .reviews-list {
+                gap: 15px;
+            }
+        }
 
-/* ========================================================
+        /* ========================================================
    10. Lead Form Section
    ======================================================== */
-.lead-form-section {
-    padding-top: 25px;
-    padding-bottom: 30px;
-    background-color: var(--bg-cream);
-}
+        .lead-form-section {
+            padding-top: 25px;
+            padding-bottom: 30px;
+            background-color: var(--bg-cream);
+        }
 
-.lead-form-card {
-    background: #FFFFFF;
-    border: 2px solid var(--gold);
-    border-radius: 20px;
-    padding: 24px 20px;
-    box-shadow: 0 6px 25px rgba(62, 39, 35, 0.12);
-    max-width: 426px;
-    margin: 0 auto;
-    box-sizing: border-box;
-}
+        .lead-form-card {
+            background: #FFFFFF;
+            border: 2px solid var(--gold);
+            border-radius: 20px;
+            padding: 24px 20px;
+            box-shadow: 0 6px 25px rgba(62, 39, 35, 0.12);
+            max-width: 426px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
 
-.lead-form-subtext {
-    font-size: 15.5px;
-    font-weight: 700;
-    color: var(--primary-brown);
-    text-align: center;
-    line-height: 1.5;
-    margin-bottom: 22px;
-    background: rgba(212, 160, 23, 0.1);
-    padding: 12px 14px;
-    border-radius: 12px;
-    border-left: 4px solid var(--gold);
-}
+        .lead-form-subtext {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: var(--primary-brown);
+            text-align: center;
+            line-height: 1.5;
+            margin-bottom: 22px;
+            background: rgba(212, 160, 23, 0.1);
+            padding: 12px 14px;
+            border-radius: 12px;
+            border-left: 4px solid var(--gold);
+        }
 
-.lead-form {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    width: 100%;
-}
+        .lead-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            width: 100%;
+        }
 
-.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    text-align: left;
-    width: 100%;
-}
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            text-align: left;
+            width: 100%;
+        }
 
-.form-group label {
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--primary-brown);
-    display: block;
-}
+        .form-group label {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--primary-brown);
+            display: block;
+        }
 
-.form-group input {
-    width: 100%;
-    height: 50px;
-    padding: 0 16px;
-    font-size: 15.5px;
-    font-family: inherit;
-    color: var(--text-dark);
-    background: #FFFDF7;
-    border: 1.5px solid rgba(62, 39, 35, 0.28);
-    border-radius: 12px;
-    outline: none;
-    box-sizing: border-box;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-    display: block;
-}
+        .form-group input {
+            width: 100%;
+            height: 50px;
+            padding: 0 16px;
+            font-size: 15.5px;
+            font-family: inherit;
+            color: var(--text-dark);
+            background: #FFFDF7;
+            border: 1.5px solid rgba(62, 39, 35, 0.28);
+            border-radius: 12px;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+            display: block;
+        }
 
-.form-group input:focus {
-    border-color: var(--gold);
-    box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
-    background: #FFFFFF;
-}
+        .form-group input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
+            background: #FFFFFF;
+        }
 
-.form-group input::placeholder {
-    color: #9E9E9E;
-    font-size: 14.5px;
-}
+        .form-group input::placeholder {
+            color: #9E9E9E;
+            font-size: 14.5px;
+        }
 
-.lead-submit-btn {
-    width: 100%;
-    height: 52px;
-    background: linear-gradient(135deg, #D4A017 0%, #B38600 100%);
-    color: #FFFFFF;
-    font-size: 17.5px;
-    font-weight: 800;
-    font-family: inherit;
-    border: none;
-    border-radius: 14px;
-    cursor: pointer;
-    box-shadow: 0 4px 16px rgba(179, 134, 0, 0.35);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-    margin-top: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    box-sizing: border-box;
-}
+        .lead-submit-btn {
+            width: 100%;
+            height: 52px;
+            background: linear-gradient(135deg, #D4A017 0%, #B38600 100%);
+            color: #FFFFFF;
+            font-size: 17.5px;
+            font-weight: 800;
+            font-family: inherit;
+            border: none;
+            border-radius: 14px;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(179, 134, 0, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-sizing: border-box;
+        }
 
-.lead-submit-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(179, 134, 0, 0.45);
-    filter: brightness(1.05);
-}
+        .lead-submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(179, 134, 0, 0.45);
+            filter: brightness(1.05);
+        }
 
-.lead-submit-btn:active {
-    transform: translateY(0);
-}
+        .lead-submit-btn:active {
+            transform: translateY(0);
+        }
 
-.form-success-box {
-    text-align: center;
-    padding: 24px 16px;
-    background: #F1F8E9;
-    border: 2px solid #66BB6A;
-    border-radius: 16px;
-    margin-top: 10px;
-}
+        .form-success-box {
+            text-align: center;
+            padding: 24px 16px;
+            background: #F1F8E9;
+            border: 2px solid #66BB6A;
+            border-radius: 16px;
+            margin-top: 10px;
+        }
 
-.form-success-box .success-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    background: #2E7D32;
-    color: #FFFFFF;
-    font-size: 26px;
-    font-weight: 800;
-    border-radius: 50%;
-    margin-bottom: 12px;
-}
+        .form-success-box .success-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            background: #2E7D32;
+            color: #FFFFFF;
+            font-size: 26px;
+            font-weight: 800;
+            border-radius: 50%;
+            margin-bottom: 12px;
+        }
 
-.form-success-box h3 {
-    font-size: 18px;
-    font-weight: 800;
-    color: #1B5E20;
-    margin-bottom: 8px;
-}
+        .form-success-box h3 {
+            font-size: 18px;
+            font-weight: 800;
+            color: #1B5E20;
+            margin-bottom: 8px;
+        }
 
-.form-success-box p {
-    font-size: 15px;
-    color: #33691E;
-    line-height: 1.5;
-}
+        .form-success-box p {
+            font-size: 15px;
+            color: #33691E;
+            line-height: 1.5;
+        }
 
-/* ========================================================
+        /* ========================================================
    11. Frequently Asked Questions (FAQ) Section
    ======================================================== */
-.faq-section {
-    padding-top: 25px;
-    padding-bottom: 30px;
-    background-color: var(--bg-cream);
-}
+        .faq-section {
+            padding-top: 25px;
+            padding-bottom: 30px;
+            background-color: var(--bg-cream);
+        }
 
-.faq-accordion {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    max-width: 426px;
-    margin: 0 auto;
-    padding: 0 4px;
-    box-sizing: border-box;
-}
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            max-width: 426px;
+            margin: 0 auto;
+            padding: 0 4px;
+            box-sizing: border-box;
+        }
 
-.accordion-item {
-    background: #FFFFFF;
-    border: 1.5px solid var(--border-gold);
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 2px 10px rgba(62, 39, 35, 0.06);
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
-}
+        .accordion-item {
+            background: #FFFFFF;
+            border: 1.5px solid var(--border-gold);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(62, 39, 35, 0.06);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
 
-.accordion-item.active {
-    border-color: var(--gold);
-    box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
-}
+        .accordion-item.active {
+            border-color: var(--gold);
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.12);
+        }
 
-.accordion-header {
-    width: 100%;
-    background: none;
-    border: none;
-    padding: 16px 16px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    text-align: left;
-    cursor: pointer;
-    font-family: inherit;
-    color: var(--primary-brown);
-    box-sizing: border-box;
-}
+        .accordion-header {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 16px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            text-align: left;
+            cursor: pointer;
+            font-family: inherit;
+            color: var(--primary-brown);
+            box-sizing: border-box;
+        }
 
-.accordion-title {
-    font-size: 16px;
-    font-weight: 800;
-    line-height: 1.4;
-    color: var(--primary-brown);
-}
+        .accordion-title {
+            font-size: 16px;
+            font-weight: 800;
+            line-height: 1.4;
+            color: var(--primary-brown);
+        }
 
-.accordion-icon {
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--gold);
-    flex-shrink: 0;
-    width: 28px;
-    height: 28px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: rgba(212, 160, 23, 0.12);
-    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, color 0.3s ease;
-}
+        .accordion-icon {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--gold);
+            flex-shrink: 0;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(212, 160, 23, 0.12);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, color 0.3s ease;
+        }
 
-.accordion-item.active .accordion-icon {
-    transform: rotate(45deg);
-    background-color: var(--gold);
-    color: #FFFFFF;
-}
+        .accordion-item.active .accordion-icon {
+            transform: rotate(45deg);
+            background-color: var(--gold);
+            color: #FFFFFF;
+        }
 
-.accordion-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.35s ease, padding 0.35s ease;
-    padding: 0 16px;
-    background: #FFFDF9;
-    box-sizing: border-box;
-}
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            padding: 0 16px;
+            background: #FFFDF9;
+            box-sizing: border-box;
+        }
 
-.accordion-item.active .accordion-content {
-    max-height: 400px;
-    padding: 0 16px 18px;
-    border-top: 1px dashed rgba(212, 160, 23, 0.3);
-}
+        .accordion-item.active .accordion-content {
+            max-height: 400px;
+            padding: 0 16px 18px;
+            border-top: 1px dashed rgba(212, 160, 23, 0.3);
+        }
 
-.accordion-content p {
-    font-size: 15px;
-    line-height: 1.6;
-    color: var(--text-dark);
-    margin-top: 12px;
-}
+        .accordion-content p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin-top: 12px;
+        }
 
-/* ========================================================
+        /* ========================================================
    12. Disclaimer / Footer
    ======================================================== */
-.page-footer {
-    padding: 24px 14px 95px;
-    background-color: var(--bg-cream);
-    text-align: center;
-}
+        .page-footer {
+            padding: 24px 14px 95px;
+            background-color: var(--bg-cream);
+            text-align: center;
+        }
 
-.footer-links-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 6px 8px;
-    margin-bottom: 14px;
-    padding: 0 4px;
-}
+        .footer-links-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 6px 8px;
+            margin-bottom: 14px;
+            padding: 0 4px;
+        }
 
-.footer-links-row a {
-    color: #D81B60;
-    font-size: 13px;
-    font-weight: 500;
-    text-decoration: underline;
-    transition: opacity 0.2s ease;
-}
+        .footer-links-row a {
+            color: #D81B60;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: underline;
+            transition: opacity 0.2s ease;
+        }
 
-.footer-links-row a:hover {
-    opacity: 0.8;
-}
+        .footer-links-row a:hover {
+            opacity: 0.8;
+        }
 
-.footer-link-divider {
-    color: #D81B60;
-    font-size: 12px;
-    user-select: none;
-}
+        .footer-link-divider {
+            color: #D81B60;
+            font-size: 12px;
+            user-select: none;
+        }
 
-.disclaimer-muted {
-    max-width: 426px;
-    margin: 0 auto;
-    padding: 0 8px;
-}
+        .disclaimer-muted {
+            max-width: 426px;
+            margin: 0 auto;
+            padding: 0 8px;
+        }
 
-.disclaimer-muted p {
-    font-size: 10.5px;
-    line-height: 1.5;
-    color: rgba(62, 39, 35, 0.38);
-    margin: 0;
-}
+        .disclaimer-muted p {
+            font-size: 10.5px;
+            line-height: 1.5;
+            color: rgba(62, 39, 35, 0.38);
+            margin: 0;
+        }
 
-@media (max-width: 380px) {
-    .lead-form-card {
-        padding: 18px 14px;
-    }
+        @media (max-width: 380px) {
+            .lead-form-card {
+                padding: 18px 14px;
+            }
 
-    .accordion-header {
-        padding: 14px 12px;
-    }
+            .accordion-header {
+                padding: 14px 12px;
+            }
 
-    .accordion-title {
-        font-size: 15px;
-    }
+            .accordion-title {
+                font-size: 15px;
+            }
 
-    .accordion-content p {
-        font-size: 14px;
-    }
-}
+            .accordion-content p {
+                font-size: 14px;
+            }
+        }
 
-/* ========================================================
+        /* ========================================================
    Floating Sticky Bottom CTA Bar (Dark Brown + Gold + Cream)
    ======================================================== */
-.floating-cta-bar {
-    position: fixed;
-    bottom: 14px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: calc(100% - 24px);
-    max-width: 426px;
-    z-index: 9999;
-}
+        .floating-cta-bar {
+            position: fixed;
+            bottom: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 24px);
+            max-width: 426px;
+            z-index: 9999;
+        }
 
-.floating-cta-content {
-    background: #3E2723; /* Primary: Dark Brown */
-    border: 1.5px solid #D4A017; /* Accent / CTA: Gold */
-    border-radius: 40px;
-    padding: 7px 10px 7px 10px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.45);
-}
+        .floating-cta-content {
+            background: #3E2723;
+            /* Primary: Dark Brown */
+            border: 1.5px solid #D4A017;
+            /* Accent / CTA: Gold */
+            border-radius: 40px;
+            padding: 7px 10px 7px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.45);
+        }
 
-.floating-product-thumb {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    background: #2D4A22;
-    border: 2px solid #FFFFFF;
-    overflow: hidden;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-}
+        .floating-product-thumb {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #2D4A22;
+            border: 2px solid #FFFFFF;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+        }
 
-.floating-product-thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    transform: scale(1.15);
-}
+        .floating-product-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transform: scale(1.15);
+        }
 
-.floating-product-info {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-    min-width: 0;
-}
+        .floating-product-info {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            min-width: 0;
+        }
 
-.floating-title {
-    font-size: 16px;
-    font-weight: 800;
-    color: #FFFFFF;
-    line-height: 1.2;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
+        .floating-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: #FFFFFF;
+            line-height: 1.2;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
 
-.floating-subtitle {
-    font-size: 11.5px;
-    font-weight: 600;
-    color: #D4A017; /* Accent / Gold */
-    line-height: 1.25;
-    margin-top: 2px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
+        .floating-subtitle {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #D4A017;
+            /* Accent / Gold */
+            line-height: 1.25;
+            margin-top: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
 
-.floating-order-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #D4A017; /* Accent / CTA: Gold */
-    color: #3E2723; /* Primary: Dark Brown */
-    font-size: 16px;
-    font-weight: 800;
-    text-decoration: none;
-    padding: 10px 22px;
-    border-radius: 30px;
-    flex-shrink: 0;
-    box-shadow: 0 4px 16px rgba(212, 160, 23, 0.45);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-    cursor: pointer;
-}
+        .floating-order-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #D4A017;
+            /* Accent / CTA: Gold */
+            color: #3E2723;
+            /* Primary: Dark Brown */
+            font-size: 16px;
+            font-weight: 800;
+            text-decoration: none;
+            padding: 10px 22px;
+            border-radius: 30px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 16px rgba(212, 160, 23, 0.45);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+            cursor: pointer;
+        }
 
-.floating-order-btn:hover {
-    transform: translateY(-2px) scale(1.02);
-    box-shadow: 0 6px 20px rgba(212, 160, 23, 0.65);
-    filter: brightness(1.08);
-}
+        .floating-order-btn:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(212, 160, 23, 0.65);
+            filter: brightness(1.08);
+        }
 
-.floating-order-btn:active {
-    transform: translateY(0) scale(0.98);
-}
+        .floating-order-btn:active {
+            transform: translateY(0) scale(0.98);
+        }
 
-/* Page container bottom clearance so floating bar doesn't obscure content */
-.page-container {
-    padding-bottom: 95px;
-}
+        /* Page container bottom clearance so floating bar doesn't obscure content */
+        .page-container {
+            padding-bottom: 95px;
+        }
 
-@media (max-width: 380px) {
-    .floating-cta-bar {
-        bottom: 10px;
-        width: calc(100% - 16px);
-    }
+        @media (max-width: 380px) {
+            .floating-cta-bar {
+                bottom: 10px;
+                width: calc(100% - 16px);
+            }
 
-    .floating-product-thumb {
-        width: 44px;
-        height: 44px;
-    }
+            .floating-product-thumb {
+                width: 44px;
+                height: 44px;
+            }
 
-    .floating-title {
-        font-size: 15px;
-    }
+            .floating-title {
+                font-size: 15px;
+            }
 
-    .floating-subtitle {
-        font-size: 11px;
-    }
+            .floating-subtitle {
+                font-size: 11px;
+            }
 
-    .floating-order-btn {
-        padding: 9px 18px;
-        font-size: 15px;
-    }
-}
+            .floating-order-btn {
+                padding: 9px 18px;
+                font-size: 15px;
+            }
+        }
 
-/* ========================================================
+        /* ========================================================
    Policy Popups / Modals (Matched to Reference Images)
    ======================================================== */
-.policy-modal-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.65);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    z-index: 10000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
-    box-sizing: border-box;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.25s ease, visibility 0.25s ease;
-}
+        .policy-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            box-sizing: border-box;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.25s ease, visibility 0.25s ease;
+        }
 
-.policy-modal-overlay.active {
-    opacity: 1;
-    visibility: visible;
-}
+        .policy-modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
 
-.policy-modal-card {
-    background: #FFFFFF;
-    border-radius: 24px;
-    width: 100%;
-    max-width: 410px;
-    max-height: 84vh;
-    overflow-y: auto;
-    overflow-x: hidden;
-    padding: 24px 20px 22px;
-    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
-    position: relative;
-    box-sizing: border-box;
-    transform: scale(0.94);
-    transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
-}
+        .policy-modal-card {
+            background: #FFFFFF;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 410px;
+            max-height: 84vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 24px 20px 22px;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+            position: relative;
+            box-sizing: border-box;
+            transform: scale(0.94);
+            transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
+        }
 
-.policy-modal-overlay.active .policy-modal-card {
-    transform: scale(1);
-}
+        .policy-modal-overlay.active .policy-modal-card {
+            transform: scale(1);
+        }
 
-/* Custom smooth scrollbar */
-.policy-modal-card::-webkit-scrollbar {
-    width: 6px;
-}
+        /* Custom smooth scrollbar */
+        .policy-modal-card::-webkit-scrollbar {
+            width: 6px;
+        }
 
-.policy-modal-card::-webkit-scrollbar-track {
-    background: #F1F1F1;
-    border-radius: 4px;
-}
+        .policy-modal-card::-webkit-scrollbar-track {
+            background: #F1F1F1;
+            border-radius: 4px;
+        }
 
-.policy-modal-card::-webkit-scrollbar-thumb {
-    background: #CBD5E1;
-    border-radius: 4px;
-}
+        .policy-modal-card::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 4px;
+        }
 
-.policy-modal-close {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background: #FCE4EC;
-    color: #D81B60;
-    border: none;
-    font-size: 22px;
-    line-height: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: background 0.2s ease, transform 0.2s ease;
-    z-index: 2;
-}
+        .policy-modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: #FCE4EC;
+            color: #D81B60;
+            border: none;
+            font-size: 22px;
+            line-height: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+            z-index: 2;
+        }
 
-.policy-modal-close:hover {
-    background: #F8BBD0;
-    transform: scale(1.08);
-}
+        .policy-modal-close:hover {
+            background: #F8BBD0;
+            transform: scale(1.08);
+        }
 
-.policy-modal-pane {
-    display: none;
-}
+        .policy-modal-pane {
+            display: none;
+        }
 
-.policy-modal-pane.active {
-    display: block;
-}
+        .policy-modal-pane.active {
+            display: block;
+        }
 
-.policy-modal-title {
-    font-size: 21px;
-    font-weight: 800;
-    color: #1A1A1A;
-    margin: 0 0 8px;
-    line-height: 1.25;
-    padding-right: 36px;
-}
+        .policy-modal-title {
+            font-size: 21px;
+            font-weight: 800;
+            color: #1A1A1A;
+            margin: 0 0 8px;
+            line-height: 1.25;
+            padding-right: 36px;
+        }
 
-.policy-modal-badge {
-    display: inline-block;
-    background: #FCE4EC;
-    color: #D81B60;
-    font-size: 11.5px;
-    font-weight: 600;
-    padding: 4px 11px;
-    border-radius: 12px;
-    margin-bottom: 14px;
-}
+        .policy-modal-badge {
+            display: inline-block;
+            background: #FCE4EC;
+            color: #D81B60;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 4px 11px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+        }
 
-.policy-modal-intro {
-    font-size: 13.5px;
-    line-height: 1.55;
-    color: #2D3748;
-    margin: 0 0 12px;
-}
+        .policy-modal-intro {
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: #2D3748;
+            margin: 0 0 12px;
+        }
 
-.policy-modal-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 14px;
-}
+        .policy-modal-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 14px;
+        }
 
-.policy-modal-list li {
-    position: relative;
-    padding: 8px 0 8px 18px;
-    border-bottom: 1px dashed #F8BBD0;
-    font-size: 13px;
-    line-height: 1.5;
-    color: #2D3748;
-}
+        .policy-modal-list li {
+            position: relative;
+            padding: 8px 0 8px 18px;
+            border-bottom: 1px dashed #F8BBD0;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #2D3748;
+        }
 
-.policy-modal-list li:last-child {
-    border-bottom: none;
-}
+        .policy-modal-list li:last-child {
+            border-bottom: none;
+        }
 
-.policy-modal-list li::before {
-    content: "•";
-    position: absolute;
-    left: 2px;
-    top: 7px;
-    color: #F06292;
-    font-size: 16px;
-    line-height: 1;
-}
+        .policy-modal-list li::before {
+            content: "•";
+            position: absolute;
+            left: 2px;
+            top: 7px;
+            color: #F06292;
+            font-size: 16px;
+            line-height: 1;
+        }
 
-.policy-highlight-box {
-    background: #FCE4EC;
-    border-left: 4px solid #F06292;
-    border-radius: 6px;
-    padding: 11px 13px;
-    font-size: 12.5px;
-    line-height: 1.55;
-    color: #2D3748;
-    margin: 14px 0;
-}
+        .policy-highlight-box {
+            background: #FCE4EC;
+            border-left: 4px solid #F06292;
+            border-radius: 6px;
+            padding: 11px 13px;
+            font-size: 12.5px;
+            line-height: 1.55;
+            color: #2D3748;
+            margin: 14px 0;
+        }
 
-.policy-modal-footer-note {
-    font-size: 12.5px;
-    line-height: 1.55;
-    color: #4A5568;
-    margin: 12px 0 0;
-}
+        .policy-modal-footer-note {
+            font-size: 12.5px;
+            line-height: 1.55;
+            color: #4A5568;
+            margin: 12px 0 0;
+        }
 
-.policy-modal-extra-note {
-    font-size: 12px;
-    line-height: 1.55;
-    color: #555555;
-    margin: 12px 0 0;
-}
+        .policy-modal-extra-note {
+            font-size: 12px;
+            line-height: 1.55;
+            color: #555555;
+            margin: 12px 0 0;
+        }
     </style>
 </head>
+
 <body>
 
     <div class="page-container">
         <!-- 1. Banner Image -->
         <div class="hero-image-wrapper">
-            <img src="images/ganth-problem.avif" alt="शरीर पर उभरी गाँठ या चर्बी की गठान आपको रोज़ परेशान करती है?" class="hero-img">
+            <img src="images/banner.avif" alt="क्या शरीर पर उभरी गांठ आपको रोज़ परेशान कर रही है?" class="hero-img">
         </div>
 
         <!-- 2. Banner Under Card (Exact User Content) -->
@@ -1880,7 +1889,9 @@ body {
             </h2>
             <div class="intro-card-divider"></div>
             <p class="intro-card-desc">
-                <strong class="product-brand-name">GathHeal – Natural Lump Heal</strong> – एक आयुर्वेदिक डाइटरी सप्लीमेंट जो लिपोमा (चर्बी की गाँठ) के आकार और दिखावट को कम करने में सहायक है और आपके समग्र स्वास्थ्य को सपोर्ट करता है। 🌿
+                <strong class="product-brand-name">GathHeal – Natural Lump Heal</strong> – एक आयुर्वेदिक डाइटरी
+                सप्लीमेंट जो लिपोमा (चर्बी की गाँठ) के आकार और दिखावट को कम करने में सहायक है और आपके समग्र स्वास्थ्य को
+                सपोर्ट करता है। 🌿
             </p>
         </div>
 
@@ -1903,7 +1914,8 @@ body {
                 <!-- Circular Pin Container -->
                 <div class="spotlight-pin-container">
                     <div class="spotlight-circle-frame">
-                        <img src="images/product.avif" alt="GathHeal Natural Lump Heal Capsule" class="spotlight-product-img">
+                        <img src="images/product.avif" alt="GathHeal Natural Lump Heal Capsule"
+                            class="spotlight-product-img">
                     </div>
                     <!-- Pointer Cone -->
                     <div class="spotlight-pointer"></div>
@@ -1916,7 +1928,8 @@ body {
             <!-- Intro Text -->
             <div class="capsule-intro-card">
                 <p class="capsule-main-text">
-                    <strong>GathHeal</strong> एक प्राकृतिक हर्बल सप्लीमेंट है, जिसे लिपोमा के आकार और दिखावट को कम करने और शरीर के समग्र स्वास्थ्य को सपोर्ट करने के लिए बनाया गया है।
+                    <strong>GathHeal</strong> एक प्राकृतिक हर्बल सप्लीमेंट है, जिसे लिपोमा के आकार और दिखावट को कम करने
+                    और शरीर के समग्र स्वास्थ्य को सपोर्ट करने के लिए बनाया गया है।
                 </p>
             </div>
 
@@ -1925,14 +1938,16 @@ body {
                 <div class="capsule-point-item">
                     <span class="point-leaf-icon">🌿</span>
                     <div class="point-content">
-                        <p><strong>नियमित सेवन</strong> – निर्देशानुसार रोज़ाना लेने से शरीर को लगातार सपोर्ट मिलता है।</p>
+                        <p><strong>नियमित सेवन</strong> – निर्देशानुसार रोज़ाना लेने से शरीर को लगातार सपोर्ट मिलता है।
+                        </p>
                     </div>
                 </div>
 
                 <div class="capsule-point-item">
                     <span class="point-leaf-icon">🌿</span>
                     <div class="point-content">
-                        <p><strong>संतुलित जीवनशैली के साथ</strong> – हल्का भोजन, सक्रिय दिनचर्या और GathHeal का साथ बेहतर सपोर्ट देता है।</p>
+                        <p><strong>संतुलित जीवनशैली के साथ</strong> – हल्का भोजन, सक्रिय दिनचर्या और GathHeal का साथ
+                            बेहतर सपोर्ट देता है।</p>
                     </div>
                 </div>
 
@@ -2051,7 +2066,8 @@ body {
                 <!-- Row 3: Text on Left, Circle Image 4.3 on Right -->
                 <div class="capsule-flow-row row-text-circle">
                     <div class="capsule-text-box">
-                        <p>जिनके डॉक्टर ने गाँठ को लिपोमा बताया है और जो सहायक सप्लीमेंट के बारे में जानना चाहते हैं।</p>
+                        <p>जिनके डॉक्टर ने गाँठ को लिपोमा बताया है और जो सहायक सप्लीमेंट के बारे में जानना चाहते हैं।
+                        </p>
                     </div>
                     <div class="capsule-circle-box">
                         <div class="circle-inner">
@@ -2268,7 +2284,10 @@ body {
                     </div>
 
                     <p class="review-quote-text">
-                        “हाथ और गर्दन के पास कई महीनों से चर्बी की गाँठ (Lipoma) थी जिससे उठने-बैठने में बहुत असहजता और खिंचाव रहता था। <strong>GathHeal Capsule</strong> लेना शुरू किया तो <strong>न सिर्फ गाँठ का साइज कम हुआ, बल्कि भारीपन और दर्द भी पूरी तरह दूर हो गया।</strong> अब काफी हल्का महसूस होता है। 100% असरदार और प्राकृतिक आयुर्वेदिक इलाज है।”
+                        “हाथ और गर्दन के पास कई महीनों से चर्बी की गाँठ (Lipoma) थी जिससे उठने-बैठने में बहुत असहजता और
+                        खिंचाव रहता था। <strong>GathHeal Capsule</strong> लेना शुरू किया तो <strong>न सिर्फ गाँठ का साइज
+                            कम हुआ, बल्कि भारीपन और दर्द भी पूरी तरह दूर हो गया।</strong> अब काफी हल्का महसूस होता है।
+                        100% असरदार और प्राकृतिक आयुर्वेदिक इलाज है।”
                     </p>
                 </div>
 
@@ -2296,7 +2315,10 @@ body {
                     </div>
 
                     <p class="review-quote-text">
-                        “पहले मुझे शरीर पर उभरी चर्बी की गाँठ को देखकर बहुत डर लगता था कि कहीं ऑपरेशन न कराना पड़े। <strong>GathHeal Capsule ने मेरा डर और चिंता हमेशा के लिए मिटा दी।</strong> सिर्फ एक महीने के नियमित इस्तेमाल से <strong>गाँठ काफी हद तक घुल गई और स्किन बिल्कुल नॉर्मल होने लगी।</strong> यह पूरी तरह सुरक्षित दवा है।”
+                        “पहले मुझे शरीर पर उभरी चर्बी की गाँठ को देखकर बहुत डर लगता था कि कहीं ऑपरेशन न कराना पड़े।
+                        <strong>GathHeal Capsule ने मेरा डर और चिंता हमेशा के लिए मिटा दी।</strong> सिर्फ एक महीने के
+                        नियमित इस्तेमाल से <strong>गाँठ काफी हद तक घुल गई और स्किन बिल्कुल नॉर्मल होने लगी।</strong> यह
+                        पूरी तरह सुरक्षित दवा है।”
                     </p>
                 </div>
 
@@ -2309,7 +2331,8 @@ body {
                             </div>
                             <div class="reviewer-info">
                                 <h4 class="reviewer-name">राजेश शर्मा</h4>
-                                <span class="reviewer-location"><span class="pin-icon">📍</span> इंदौर, मध्य प्रदेश</span>
+                                <span class="reviewer-location"><span class="pin-icon">📍</span> इंदौर, मध्य
+                                    प्रदेश</span>
                             </div>
                         </div>
                         <div class="verified-badge">✓ Verified Buyer</div>
@@ -2324,7 +2347,10 @@ body {
                     </div>
 
                     <p class="review-quote-text">
-                        “पीठ पर कई सालों से चर्बी की सख्त गाँठ बनी हुई थी जिससे सोने में भी परेशानी होती थी। कई दवाएं आजमाईं पर कोई फायदा नहीं हुआ। <strong>GathHeal के उपयोग से 3-4 हफ़्तों में गाँठ पूरी तरह नरम होकर पिघलने लगी।</strong> अब कोई सूजन या गांठ महसूस नहीं होती, <strong>बिना सर्जरी के मुझे नया जीवन मिला।</strong>”
+                        “पीठ पर कई सालों से चर्बी की सख्त गाँठ बनी हुई थी जिससे सोने में भी परेशानी होती थी। कई दवाएं
+                        आजमाईं पर कोई फायदा नहीं हुआ। <strong>GathHeal के उपयोग से 3-4 हफ़्तों में गाँठ पूरी तरह नरम
+                            होकर पिघलने लगी।</strong> अब कोई सूजन या गांठ महसूस नहीं होती, <strong>बिना सर्जरी के मुझे
+                            नया जीवन मिला।</strong>”
                     </p>
                 </div>
             </div>
@@ -2340,14 +2366,21 @@ body {
                 <form id="orderForm" class="lead-form" autocomplete="off" novalidate>
                     <div class="form-group">
                         <label for="leadName">नाम</label>
-                        <input type="text" id="leadName" name="order_client_name" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" readonly onfocus="this.removeAttribute('readonly');" placeholder="अपना नाम दर्ज करें" required>
-                        <span class="field-error-msg" id="nameError" style="display: none; color: #D32F2F; font-size: 13px; font-weight: 600; margin-top: 4px;"></span>
+                        <input type="text" id="leadName" name="order_client_name" autocomplete="off" autocorrect="off"
+                            autocapitalize="off" spellcheck="false" readonly onfocus="this.removeAttribute('readonly');"
+                            placeholder="अपना नाम दर्ज करें" required>
+                        <span class="field-error-msg" id="nameError"
+                            style="display: none; color: #D32F2F; font-size: 13px; font-weight: 600; margin-top: 4px;"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="leadPhone">मोबाइल नंबर (10 अंक)</label>
-                        <input type="tel" id="leadPhone" name="order_client_contact" inputmode="numeric" maxlength="10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" readonly onfocus="this.removeAttribute('readonly');" placeholder="10 अंकों का मोबाइल नंबर दर्ज करें" required>
-                        <span class="field-error-msg" id="phoneError" style="display: none; color: #D32F2F; font-size: 13px; font-weight: 600; margin-top: 4px;"></span>
+                        <input type="tel" id="leadPhone" name="order_client_contact" inputmode="numeric" maxlength="10"
+                            autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" readonly
+                            onfocus="this.removeAttribute('readonly');" placeholder="10 अंकों का मोबाइल नंबर दर्ज करें"
+                            required>
+                        <span class="field-error-msg" id="phoneError"
+                            style="display: none; color: #D32F2F; font-size: 13px; font-weight: 600; margin-top: 4px;"></span>
                     </div>
 
                     <button type="submit" class="submit-btn lead-submit-btn">मुझे जानकारी चाहिए</button>
@@ -2375,7 +2408,8 @@ body {
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-content">
-                        <p>जी हाँ! GathHeal एक 100% प्राकृतिक आयुर्वेदिक डाइटरी सप्लीमेंट है। सामग्री की पूरी सूची पैक पर उपलब्ध है।</p>
+                        <p>जी हाँ! GathHeal एक 100% प्राकृतिक आयुर्वेदिक डाइटरी सप्लीमेंट है। सामग्री की पूरी सूची पैक
+                            पर उपलब्ध है।</p>
                     </div>
                 </div>
 
@@ -2386,7 +2420,8 @@ body {
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-content">
-                        <p>GathHeal लिपोमा के आकार और दिखावट को कम करने में सहायक है और समग्र स्वास्थ्य को सपोर्ट करता है। नियमित सेवन और संतुलित जीवनशैली से बेहतर सपोर्ट मिलता है।</p>
+                        <p>GathHeal लिपोमा के आकार और दिखावट को कम करने में सहायक है और समग्र स्वास्थ्य को सपोर्ट करता
+                            है। नियमित सेवन और संतुलित जीवनशैली से बेहतर सपोर्ट मिलता है।</p>
                     </div>
                 </div>
 
@@ -2408,7 +2443,8 @@ body {
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-content">
-                        <p>GathHeal एक सप्लीमेंट है, इलाज या सर्जरी का विकल्प नहीं। जो लोग पहले प्राकृतिक सपोर्ट आज़माना चाहते हैं, उनके लिए यह एक अच्छा विकल्प है।</p>
+                        <p>GathHeal एक सप्लीमेंट है, इलाज या सर्जरी का विकल्प नहीं। जो लोग पहले प्राकृतिक सपोर्ट आज़माना
+                            चाहते हैं, उनके लिए यह एक अच्छा विकल्प है।</p>
                     </div>
                 </div>
 
@@ -2419,7 +2455,8 @@ body {
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-content">
-                        <p>बहुत आसान है! फॉर्म भरें, हमारी टीम आपको कॉल करके कीमत, डिलीवरी और रिफंड की लिखित शर्तें बताएगी।</p>
+                        <p>बहुत आसान है! फॉर्म भरें, हमारी टीम आपको कॉल करके कीमत, डिलीवरी और रिफंड की लिखित शर्तें
+                            बताएगी।</p>
                     </div>
                 </div>
             </div>
@@ -2439,7 +2476,9 @@ body {
                 <a href="#legal" class="policy-link" data-policy="legal">Legal Disclaimer</a>
             </div>
             <div class="disclaimer-muted">
-                <p>Disclaimer – GathHeal is a dietary supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.</p>
+                <p>Disclaimer – GathHeal is a dietary supplement. Results may vary from person to person. This product
+                    is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before
+                    use if you have any medical condition.</p>
             </div>
         </footer>
 
@@ -2461,22 +2500,26 @@ body {
     <!-- Policy Popup Modal (Exactly Matching Reference Images) -->
     <div class="policy-modal-overlay" id="policyModalOverlay" role="dialog" aria-modal="true" aria-hidden="true">
         <div class="policy-modal-card">
-            <button type="button" class="policy-modal-close" id="policyModalClose" aria-label="Close modal">&times;</button>
-            
+            <button type="button" class="policy-modal-close" id="policyModalClose"
+                aria-label="Close modal">&times;</button>
+
             <!-- 1. Privacy Policy -->
             <div class="policy-modal-pane" id="policy-privacy">
                 <h3 class="policy-modal-title">Privacy Policy</h3>
                 <span class="policy-modal-badge">Last updated: June 2026</span>
-                <p class="policy-modal-intro">GathHeal आपकी personal information की सुरक्षा को सर्वोच्च प्राथमिकता देता है। जब आप order करते हैं तो हम निम्नलिखित जानकारी एकत्र करते हैं:</p>
+                <p class="policy-modal-intro">GathHeal आपकी personal information की सुरक्षा को सर्वोच्च प्राथमिकता देता
+                    है। जब आप order करते हैं तो हम निम्नलिखित जानकारी एकत्र करते हैं:</p>
                 <ul class="policy-modal-list">
                     <li>नाम, मोबाइल नंबर और delivery address</li>
                     <li>Payment details (encrypted और secure)</li>
                     <li>Order history और purchase records</li>
                 </ul>
                 <div class="policy-highlight-box">
-                    आपकी जानकारी किसी third-party को नहीं बेची जाती। इसका उपयोग केवल order processing और delivery के लिए किया जाता है।
+                    आपकी जानकारी किसी third-party को नहीं बेची जाती। इसका उपयोग केवल order processing और delivery के लिए
+                    किया जाता है।
                 </div>
-                <p class="policy-modal-footer-note">हम industry-standard SSL encryption का उपयोग करते हैं। किसी भी privacy concern के लिए हमसे contact करें।</p>
+                <p class="policy-modal-footer-note">हम industry-standard SSL encryption का उपयोग करते हैं। किसी भी
+                    privacy concern के लिए हमसे contact करें।</p>
             </div>
 
             <!-- 2. Terms & Conditions -->
@@ -2519,7 +2562,8 @@ body {
             <div class="policy-modal-pane" id="policy-cancellation">
                 <h3 class="policy-modal-title">Cancellation Policy</h3>
                 <span class="policy-modal-badge">7-Day Easy Return</span>
-                <p class="policy-modal-intro">आप order confirm होने के 24 घंटे के अंदर cancellation request कर सकते हैं।</p>
+                <p class="policy-modal-intro">आप order confirm होने के 24 घंटे के अंदर cancellation request कर सकते हैं।
+                </p>
                 <ul class="policy-modal-list">
                     <li>Order dispatch होने के बाद cancellation संभव नहीं</li>
                     <li>Damaged या wrong product मिलने पर 7 दिन के अंदर complaint करें</li>
@@ -2527,7 +2571,8 @@ body {
                     <li>Refund 5–7 business days में original payment method पर</li>
                 </ul>
                 <div class="policy-highlight-box">
-                    Return के लिए product original packaging में होना ज़रूरी है। Unboxing video होने पर claim जल्दी process होता है।
+                    Return के लिए product original packaging में होना ज़रूरी है। Unboxing video होने पर claim जल्दी
+                    process होता है।
                 </div>
             </div>
 
@@ -2535,7 +2580,8 @@ body {
             <div class="policy-modal-pane" id="policy-legal">
                 <h3 class="policy-modal-title">Legal Disclaimer</h3>
                 <span class="policy-modal-badge">Important Notice</span>
-                <p class="policy-modal-intro">GathHeal एक natural wellness supplement है। इस product के बारे में निम्नलिखित बातें ध्यान में रखें:</p>
+                <p class="policy-modal-intro">GathHeal एक natural wellness supplement है। इस product के बारे में
+                    निम्नलिखित बातें ध्यान में रखें:</p>
                 <ul class="policy-modal-list">
                     <li>यह product किसी भी बीमारी का diagnosis, treatment, cure या prevention नहीं करता</li>
                     <li>Results individual to individual अलग हो सकते हैं</li>
@@ -2544,407 +2590,415 @@ body {
                     <li>Pregnant, nursing women या किसी chronic illness वाले व्यक्ति पहले physician से consult करें</li>
                 </ul>
                 <div class="policy-highlight-box">
-                    Website पर दिए गए statements को Food & Drug Administration द्वारा evaluate नहीं किया गया है। यह product किसी disease को diagnose, treat, cure या prevent करने के लिए नहीं है।
+                    Website पर दिए गए statements को Food & Drug Administration द्वारा evaluate नहीं किया गया है। यह
+                    product किसी disease को diagnose, treat, cure या prevent करने के लिए नहीं है।
                 </div>
-                <p class="policy-modal-extra-note">Product की images, descriptions और testimonials केवल illustrative purpose के लिए हैं। GathHeal किसी भी indirect या consequential loss के लिए उत्तरदायी नहीं है। Your information is being collected with your consent. In this form, we only collect your name, mobile number, and basic contact details so our team can contact you and provide guidance about the information/service you requested. We do not ask for any bank details, OTP, card number, UPI PIN, or any kind of financial information. You are sharing this information voluntarily. Your details will be kept secure and used only for contact and service-related purposes.</p>
+                <p class="policy-modal-extra-note">Product की images, descriptions और testimonials केवल illustrative
+                    purpose के लिए हैं। GathHeal किसी भी indirect या consequential loss के लिए उत्तरदायी नहीं है। Your
+                    information is being collected with your consent. In this form, we only collect your name, mobile
+                    number, and basic contact details so our team can contact you and provide guidance about the
+                    information/service you requested. We do not ask for any bank details, OTP, card number, UPI PIN, or
+                    any kind of financial information. You are sharing this information voluntarily. Your details will
+                    be kept secure and used only for contact and service-related purposes.</p>
             </div>
         </div>
     </div>
 
     <script>
-// Countdown Timer Logic (15 Minutes)
-function startCountdown() {
-    let duration = 14 * 60 + 59; // 14m 59s
-    const minutesEl = document.getElementById('minutes');
-    const secondsEl = document.getElementById('seconds');
+        // Countdown Timer Logic (15 Minutes)
+        function startCountdown() {
+            let duration = 14 * 60 + 59; // 14m 59s
+            const minutesEl = document.getElementById('minutes');
+            const secondsEl = document.getElementById('seconds');
 
-    if (!minutesEl || !secondsEl) return;
+            if (!minutesEl || !secondsEl) return;
 
-    const timerInterval = setInterval(() => {
-        let minutes = Math.floor(duration / 60);
-        let seconds = duration % 60;
+            const timerInterval = setInterval(() => {
+                let minutes = Math.floor(duration / 60);
+                let seconds = duration % 60;
 
-        minutesEl.textContent = minutes < 10 ? '0' + minutes : minutes;
-        secondsEl.textContent = seconds < 10 ? '0' + seconds : seconds;
+                minutesEl.textContent = minutes < 10 ? '0' + minutes : minutes;
+                secondsEl.textContent = seconds < 10 ? '0' + seconds : seconds;
 
-        if (--duration < 0) {
-            duration = 14 * 60 + 59; // reset loop for urgency
-        }
-    }, 1000);
-}
-
-// Accordion (FAQ) Logic
-function initAccordion() {
-    const accordionHeaders = document.querySelectorAll('.accordion-header');
-
-    accordionHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const currentItem = header.parentElement;
-            const isOpen = currentItem.classList.contains('active');
-
-            // Close all items
-            document.querySelectorAll('.accordion-item').forEach(item => {
-                item.classList.remove('active');
-            });
-
-            // Toggle current item
-            if (!isOpen) {
-                currentItem.classList.add('active');
-            }
-        });
-    });
-}
-
-// Order Form Validation & Submission Logic
-function initOrderForm() {
-    const orderForm = document.getElementById('orderForm');
-    const successMessage = document.getElementById('successMessage');
-    const nameInput = document.getElementById('leadName');
-    const phoneInput = document.getElementById('leadPhone');
-    const nameError = document.getElementById('nameError');
-    const phoneError = document.getElementById('phoneError');
-
-    if (!orderForm) return;
-
-    // 1. Name: Restrict input to letters (English + Hindi/Devanagari) and spaces only
-    if (nameInput) {
-        nameInput.addEventListener('input', function () {
-            // Remove any numbers or symbols in real-time
-            this.value = this.value.replace(/[^a-zA-Z\u0900-\u097F\s]/g, '');
-            if (nameError) nameError.style.display = 'none';
-        });
-
-        nameInput.addEventListener('paste', function (e) {
-            e.preventDefault();
-            const pasteData = (e.clipboardData || window.clipboardData).getData('text');
-            const clean = pasteData.replace(/[^a-zA-Z\u0900-\u097F\s]/g, '');
-            this.value = clean;
-        });
-    }
-
-    // 2. Mobile: Restrict to only 10 digits starting with 6, 7, 8, or 9
-    if (phoneInput) {
-        phoneInput.addEventListener('input', function () {
-            // Strip any non-digits
-            let val = this.value.replace(/\D/g, '');
-
-            // First digit MUST be 6, 7, 8, or 9
-            if (val.length > 0 && !['6', '7', '8', '9'].includes(val[0])) {
-                val = ''; // Discard if not starting with 6, 7, 8, or 9
-                if (phoneError) {
-                    phoneError.textContent = 'मोबाइल नंबर 6, 7, 8 या 9 से शुरू होना चाहिए।';
-                    phoneError.style.display = 'block';
+                if (--duration < 0) {
+                    duration = 14 * 60 + 59; // reset loop for urgency
                 }
-            } else {
-                if (phoneError) phoneError.style.display = 'none';
-            }
-
-            // Limit to exactly 10 digits
-            if (val.length > 10) {
-                val = val.slice(0, 10);
-            }
-
-            this.value = val;
-        });
-
-        phoneInput.addEventListener('paste', function (e) {
-            e.preventDefault();
-            const pasteData = (e.clipboardData || window.clipboardData).getData('text');
-            let val = pasteData.replace(/\D/g, '');
-            if (val.length > 0 && ['6', '7', '8', '9'].includes(val[0])) {
-                this.value = val.slice(0, 10);
-                if (phoneError) phoneError.style.display = 'none';
-            }
-        });
-    }
-
-    // 3. Form Submission Validation
-    orderForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-
-        const nameVal = nameInput ? nameInput.value.trim() : '';
-        const phoneVal = phoneInput ? phoneInput.value.trim() : '';
-
-        // Validate Name (at least 2 letters)
-        if (!nameVal || nameVal.length < 2) {
-            if (nameError) {
-                nameError.textContent = 'कृपया अपना सही नाम दर्ज करें (केवल अक्षर)।';
-                nameError.style.display = 'block';
-            }
-            if (nameInput) nameInput.focus();
-            return;
+            }, 1000);
         }
 
-        // Validate Phone (Exactly 10 digits, starts with 6, 7, 8, 9)
-        const phoneRegex = /^[6-9]\d{9}$/;
-        if (!phoneRegex.test(phoneVal)) {
-            if (phoneError) {
-                phoneError.textContent = 'कृपया 6 से 9 से शुरू होने वाला 10 अंकों का वैध मोबाइल नंबर दर्ज करें।';
-                phoneError.style.display = 'block';
-            }
-            if (phoneInput) phoneInput.focus();
-            return;
-        }
+        // Accordion (FAQ) Logic
+        function initAccordion() {
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
 
-        // Disable submit button and show loading
-        const submitBtn = orderForm.querySelector('.submit-btn');
-        if (submitBtn) {
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = 'कृपया प्रतीक्षा करें... ⏳';
-        }
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const currentItem = header.parentElement;
+                    const isOpen = currentItem.classList.contains('active');
 
-        // Simulate order submission and redirect to thank you page
-        setTimeout(() => {
-            window.location.href = 'thankyou/index.html';
-        }, 800);
-    });
-}
-
-// Smooth scroll to order form for all internal links
-function initSmoothScroll() {
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const targetId = this.getAttribute('href');
-            if (targetId.length > 1) {
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    e.preventDefault();
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth'
+                    // Close all items
+                    document.querySelectorAll('.accordion-item').forEach(item => {
+                        item.classList.remove('active');
                     });
+
+                    // Toggle current item
+                    if (!isOpen) {
+                        currentItem.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        // Order Form Validation & Submission Logic
+        function initOrderForm() {
+            const orderForm = document.getElementById('orderForm');
+            const successMessage = document.getElementById('successMessage');
+            const nameInput = document.getElementById('leadName');
+            const phoneInput = document.getElementById('leadPhone');
+            const nameError = document.getElementById('nameError');
+            const phoneError = document.getElementById('phoneError');
+
+            if (!orderForm) return;
+
+            // 1. Name: Restrict input to letters (English + Hindi/Devanagari) and spaces only
+            if (nameInput) {
+                nameInput.addEventListener('input', function () {
+                    // Remove any numbers or symbols in real-time
+                    this.value = this.value.replace(/[^a-zA-Z\u0900-\u097F\s]/g, '');
+                    if (nameError) nameError.style.display = 'none';
+                });
+
+                nameInput.addEventListener('paste', function (e) {
+                    e.preventDefault();
+                    const pasteData = (e.clipboardData || window.clipboardData).getData('text');
+                    const clean = pasteData.replace(/[^a-zA-Z\u0900-\u097F\s]/g, '');
+                    this.value = clean;
+                });
+            }
+
+            // 2. Mobile: Restrict to only 10 digits starting with 6, 7, 8, or 9
+            if (phoneInput) {
+                phoneInput.addEventListener('input', function () {
+                    // Strip any non-digits
+                    let val = this.value.replace(/\D/g, '');
+
+                    // First digit MUST be 6, 7, 8, or 9
+                    if (val.length > 0 && !['6', '7', '8', '9'].includes(val[0])) {
+                        val = ''; // Discard if not starting with 6, 7, 8, or 9
+                        if (phoneError) {
+                            phoneError.textContent = 'मोबाइल नंबर 6, 7, 8 या 9 से शुरू होना चाहिए।';
+                            phoneError.style.display = 'block';
+                        }
+                    } else {
+                        if (phoneError) phoneError.style.display = 'none';
+                    }
+
+                    // Limit to exactly 10 digits
+                    if (val.length > 10) {
+                        val = val.slice(0, 10);
+                    }
+
+                    this.value = val;
+                });
+
+                phoneInput.addEventListener('paste', function (e) {
+                    e.preventDefault();
+                    const pasteData = (e.clipboardData || window.clipboardData).getData('text');
+                    let val = pasteData.replace(/\D/g, '');
+                    if (val.length > 0 && ['6', '7', '8', '9'].includes(val[0])) {
+                        this.value = val.slice(0, 10);
+                        if (phoneError) phoneError.style.display = 'none';
+                    }
+                });
+            }
+
+            // 3. Form Submission Validation
+            orderForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                const nameVal = nameInput ? nameInput.value.trim() : '';
+                const phoneVal = phoneInput ? phoneInput.value.trim() : '';
+
+                // Validate Name (at least 2 letters)
+                if (!nameVal || nameVal.length < 2) {
+                    if (nameError) {
+                        nameError.textContent = 'कृपया अपना सही नाम दर्ज करें (केवल अक्षर)।';
+                        nameError.style.display = 'block';
+                    }
+                    if (nameInput) nameInput.focus();
+                    return;
+                }
+
+                // Validate Phone (Exactly 10 digits, starts with 6, 7, 8, 9)
+                const phoneRegex = /^[6-9]\d{9}$/;
+                if (!phoneRegex.test(phoneVal)) {
+                    if (phoneError) {
+                        phoneError.textContent = 'कृपया 6 से 9 से शुरू होने वाला 10 अंकों का वैध मोबाइल नंबर दर्ज करें।';
+                        phoneError.style.display = 'block';
+                    }
+                    if (phoneInput) phoneInput.focus();
+                    return;
+                }
+
+                // Disable submit button and show loading
+                const submitBtn = orderForm.querySelector('.submit-btn');
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = 'कृपया प्रतीक्षा करें... ⏳';
+                }
+
+                // Simulate order submission and redirect to thank you page
+                setTimeout(() => {
+                    window.location.href = 'thankyou/index.html';
+                }, 800);
+            });
+        }
+
+        // Smooth scroll to order form for all internal links
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId.length > 1) {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            e.preventDefault();
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        }
+
+        // Staggered Scroll Animation (Ek-ek karke aana)
+        function initScrollAnimations() {
+            // 1. Serpentine List in Section 4
+            const serpentineList = document.querySelector('.serpentine-list');
+            if (serpentineList) {
+                const items = serpentineList.querySelectorAll('.serpentine-item');
+                if ('IntersectionObserver' in window) {
+                    const observer = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                items.forEach((item, index) => {
+                                    setTimeout(() => {
+                                        item.classList.add('visible');
+                                    }, index * 280); // Stagger delay of 280ms
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.12,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    observer.observe(serpentineList);
+                } else {
+                    items.forEach(item => item.classList.add('visible'));
                 }
             }
+
+            // 2. Capsule Flow in Section 5
+            const capsuleFlow = document.querySelector('.capsule-grid-flow');
+            if (capsuleFlow) {
+                const rows = capsuleFlow.querySelectorAll('.capsule-flow-row');
+                if ('IntersectionObserver' in window) {
+                    const capObserver = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                rows.forEach((row, index) => {
+                                    setTimeout(() => {
+                                        row.classList.add('visible');
+                                    }, index * 250);
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.12,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    capObserver.observe(capsuleFlow);
+                } else {
+                    rows.forEach(row => row.classList.add('visible'));
+                }
+            }
+
+            // 3. Treatment Stages in Section 6
+            const stagesTimeline = document.querySelector('.stages-timeline');
+            if (stagesTimeline) {
+                const stageCards = stagesTimeline.querySelectorAll('.stage-card');
+                if ('IntersectionObserver' in window) {
+                    const stageObserver = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                stageCards.forEach((card, index) => {
+                                    setTimeout(() => {
+                                        card.classList.add('visible');
+                                    }, index * 280);
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.12,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    stageObserver.observe(stagesTimeline);
+                } else {
+                    stageCards.forEach(card => card.classList.add('visible'));
+                }
+            }
+
+            // 4. Herbs Grid in Section 7
+            const herbsGrid = document.querySelector('.herbs-grid');
+            if (herbsGrid) {
+                const herbCards = herbsGrid.querySelectorAll('.herb-card');
+                if ('IntersectionObserver' in window) {
+                    const herbObserver = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                herbCards.forEach((card, index) => {
+                                    setTimeout(() => {
+                                        card.classList.add('visible');
+                                    }, index * 180);
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.12,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    herbObserver.observe(herbsGrid);
+                } else {
+                    herbCards.forEach(card => card.classList.add('visible'));
+                }
+            }
+
+            // 5. Trust Points in Section 8
+            const trustPointsList = document.querySelector('.trust-points-list');
+            if (trustPointsList) {
+                const trustItems = trustPointsList.querySelectorAll('.trust-point-item');
+                if ('IntersectionObserver' in window) {
+                    const trustObserver = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                trustItems.forEach((item, index) => {
+                                    setTimeout(() => {
+                                        item.classList.add('visible');
+                                    }, index * 200);
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.12,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    trustObserver.observe(trustPointsList);
+                } else {
+                    trustItems.forEach(item => item.classList.add('visible'));
+                }
+            }
+
+            // 6. Customer Reviews in Section 9
+            const reviewsList = document.querySelector('.reviews-list');
+            if (reviewsList) {
+                const reviewCards = reviewsList.querySelectorAll('.review-card');
+                if ('IntersectionObserver' in window) {
+                    const reviewObserver = new IntersectionObserver((entries, obs) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                reviewCards.forEach((card, index) => {
+                                    setTimeout(() => {
+                                        card.classList.add('visible');
+                                    }, index * 220);
+                                });
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.1,
+                        rootMargin: '0px 0px -40px 0px'
+                    });
+
+                    reviewObserver.observe(reviewsList);
+                } else {
+                    reviewCards.forEach(card => card.classList.add('visible'));
+                }
+            }
+        }
+
+        // Policy Modal Logic (Privacy, Terms, Shipping, Cancellation, Legal Disclaimer)
+        function initPolicyModals() {
+            const modalOverlay = document.getElementById('policyModalOverlay');
+            const closeBtn = document.getElementById('policyModalClose');
+            const policyLinks = document.querySelectorAll('.policy-link');
+            const panes = document.querySelectorAll('.policy-modal-pane');
+            if (!modalOverlay || !closeBtn || !policyLinks.length) return;
+
+            function openPolicy(policyId) {
+                panes.forEach(pane => {
+                    pane.classList.remove('active');
+                });
+                const targetPane = document.getElementById(`policy-${policyId}`);
+                if (targetPane) {
+                    targetPane.classList.add('active');
+                    modalOverlay.classList.add('active');
+                    modalOverlay.setAttribute('aria-hidden', 'false');
+                    document.body.style.overflow = 'hidden'; // prevent background scrolling
+                    const card = modalOverlay.querySelector('.policy-modal-card');
+                    if (card) card.scrollTop = 0;
+                }
+            }
+
+            function closePolicy() {
+                modalOverlay.classList.remove('active');
+                modalOverlay.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            policyLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const policy = this.getAttribute('data-policy');
+                    if (policy) openPolicy(policy);
+                });
+            });
+
+            closeBtn.addEventListener('click', closePolicy);
+
+            modalOverlay.addEventListener('click', function (e) {
+                if (e.target === modalOverlay) {
+                    closePolicy();
+                }
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
+                    closePolicy();
+                }
+            });
+        }
+
+        // Initialize on DOM load
+        document.addEventListener('DOMContentLoaded', () => {
+            startCountdown();
+            initAccordion();
+            initOrderForm();
+            initSmoothScroll();
+            initScrollAnimations();
+            initPolicyModals();
         });
-    });
-}
-
-// Staggered Scroll Animation (Ek-ek karke aana)
-function initScrollAnimations() {
-    // 1. Serpentine List in Section 4
-    const serpentineList = document.querySelector('.serpentine-list');
-    if (serpentineList) {
-        const items = serpentineList.querySelectorAll('.serpentine-item');
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        items.forEach((item, index) => {
-                            setTimeout(() => {
-                                item.classList.add('visible');
-                            }, index * 280); // Stagger delay of 280ms
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            observer.observe(serpentineList);
-        } else {
-            items.forEach(item => item.classList.add('visible'));
-        }
-    }
-
-    // 2. Capsule Flow in Section 5
-    const capsuleFlow = document.querySelector('.capsule-grid-flow');
-    if (capsuleFlow) {
-        const rows = capsuleFlow.querySelectorAll('.capsule-flow-row');
-        if ('IntersectionObserver' in window) {
-            const capObserver = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        rows.forEach((row, index) => {
-                            setTimeout(() => {
-                                row.classList.add('visible');
-                            }, index * 250);
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            capObserver.observe(capsuleFlow);
-        } else {
-            rows.forEach(row => row.classList.add('visible'));
-        }
-    }
-
-    // 3. Treatment Stages in Section 6
-    const stagesTimeline = document.querySelector('.stages-timeline');
-    if (stagesTimeline) {
-        const stageCards = stagesTimeline.querySelectorAll('.stage-card');
-        if ('IntersectionObserver' in window) {
-            const stageObserver = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        stageCards.forEach((card, index) => {
-                            setTimeout(() => {
-                                card.classList.add('visible');
-                            }, index * 280);
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            stageObserver.observe(stagesTimeline);
-        } else {
-            stageCards.forEach(card => card.classList.add('visible'));
-        }
-    }
-
-    // 4. Herbs Grid in Section 7
-    const herbsGrid = document.querySelector('.herbs-grid');
-    if (herbsGrid) {
-        const herbCards = herbsGrid.querySelectorAll('.herb-card');
-        if ('IntersectionObserver' in window) {
-            const herbObserver = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        herbCards.forEach((card, index) => {
-                            setTimeout(() => {
-                                card.classList.add('visible');
-                            }, index * 180);
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            herbObserver.observe(herbsGrid);
-        } else {
-            herbCards.forEach(card => card.classList.add('visible'));
-        }
-    }
-
-    // 5. Trust Points in Section 8
-    const trustPointsList = document.querySelector('.trust-points-list');
-    if (trustPointsList) {
-        const trustItems = trustPointsList.querySelectorAll('.trust-point-item');
-        if ('IntersectionObserver' in window) {
-            const trustObserver = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        trustItems.forEach((item, index) => {
-                            setTimeout(() => {
-                                item.classList.add('visible');
-                            }, index * 200);
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            trustObserver.observe(trustPointsList);
-        } else {
-            trustItems.forEach(item => item.classList.add('visible'));
-        }
-    }
-
-    // 6. Customer Reviews in Section 9
-    const reviewsList = document.querySelector('.reviews-list');
-    if (reviewsList) {
-        const reviewCards = reviewsList.querySelectorAll('.review-card');
-        if ('IntersectionObserver' in window) {
-            const reviewObserver = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        reviewCards.forEach((card, index) => {
-                            setTimeout(() => {
-                                card.classList.add('visible');
-                            }, index * 220);
-                        });
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -40px 0px'
-            });
-
-            reviewObserver.observe(reviewsList);
-        } else {
-            reviewCards.forEach(card => card.classList.add('visible'));
-        }
-    }
-}
-
-// Policy Modal Logic (Privacy, Terms, Shipping, Cancellation, Legal Disclaimer)
-function initPolicyModals() {
-    const modalOverlay = document.getElementById('policyModalOverlay');
-    const closeBtn = document.getElementById('policyModalClose');
-    const policyLinks = document.querySelectorAll('.policy-link');
-    const panes = document.querySelectorAll('.policy-modal-pane');
-    if (!modalOverlay || !closeBtn || !policyLinks.length) return;
-
-    function openPolicy(policyId) {
-        panes.forEach(pane => {
-            pane.classList.remove('active');
-        });
-        const targetPane = document.getElementById(`policy-${policyId}`);
-        if (targetPane) {
-            targetPane.classList.add('active');
-            modalOverlay.classList.add('active');
-            modalOverlay.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden'; // prevent background scrolling
-            const card = modalOverlay.querySelector('.policy-modal-card');
-            if (card) card.scrollTop = 0;
-        }
-    }
-
-    function closePolicy() {
-        modalOverlay.classList.remove('active');
-        modalOverlay.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-    }
-
-    policyLinks.forEach(link => {
-        link.addEventListener('click', function (e) {
-            e.preventDefault();
-            const policy = this.getAttribute('data-policy');
-            if (policy) openPolicy(policy);
-        });
-    });
-
-    closeBtn.addEventListener('click', closePolicy);
-
-    modalOverlay.addEventListener('click', function (e) {
-        if (e.target === modalOverlay) {
-            closePolicy();
-        }
-    });
-
-    document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
-            closePolicy();
-        }
-    });
-}
-
-// Initialize on DOM load
-document.addEventListener('DOMContentLoaded', () => {
-    startCountdown();
-    initAccordion();
-    initOrderForm();
-    initSmoothScroll();
-    initScrollAnimations();
-    initPolicyModals();
-});
 
     </script>
 </body>
+
 </html>
