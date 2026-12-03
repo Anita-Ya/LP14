@@ -225,9 +225,19 @@
             border-radius: 50%;
             overflow: hidden;
             position: relative;
-            border: 6px solid var(--primary-brown);
-            box-shadow: 0 0 0 2px var(--gold), 0 10px 28px rgba(62, 39, 35, 0.28);
+            border: 5px solid var(--primary-brown);
+            box-shadow: 0 0 0 3px var(--gold), 0 0 28px rgba(212, 160, 23, 0.4), 0 12px 28px rgba(62, 39, 35, 0.3);
             background-color: #FFFFFF;
+            z-index: 2;
+        }
+
+        .spotlight-circle-frame::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 48%, transparent 46%, rgba(25, 14, 10, 0.45) 100%);
+            pointer-events: none;
             z-index: 2;
         }
 
@@ -235,9 +245,10 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: center 48%;
+            object-position: center 49%;
             display: block;
-            transform: scale(1.2);
+            transform: scale(1.22);
+            filter: contrast(1.06) brightness(1.03) saturate(1.06);
             image-rendering: -webkit-optimize-contrast;
         }
 
